@@ -16,3 +16,7 @@ Please make sure that:
 ## Report a broken link
 
 Open an issue and paste the name and the link. If you know the new address, add it.
+
+## Licence
+
+By contributing, you agree that your addition is shared under the same [CC BY 4.0 licence](LICENSE) as the rest of the list.

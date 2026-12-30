@@ -51,4 +51,12 @@ Many of these resources teach attack techniques. Only test systems that you own 
 
 Kept by [Faith Alabi](https://github.com/thespaceio), cybersecurity consultant and instructor in Lagos, Nigeria. If it helps you, star the repo and share it with someone who needs it.
 
-All resources belong to their owners. This repo only links to them.
+## Licence
+
+The list itself is shared under the [Creative Commons Attribution 4.0 International licence (CC BY 4.0)](LICENSE). You can copy, share and adapt it, for commercial use too, as long as you give credit, link to the licence and say if you changed anything.
+
+Credit it like this:
+
+> Cybersecurity Resources by [Faith Alabi](https://github.com/thespaceio/cybersecurity-resources), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+The licence covers this list only. The books, courses, videos, tools and websites it links to belong to their owners and keep their own terms.
