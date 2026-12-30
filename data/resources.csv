@@ -1,0 +1,683 @@
+section,topic,name,type,by,link,level,cost,note
+Books,Bug bounty,Bug Bounty Bootcamp,,,https://nostarch.com/bug-bounty-bootcamp,Beginner,Paid,Finding and reporting web bugs
+Books,Bug bounty,Real-World Bug Hunting,,,https://nostarch.com/bughunting,Beginner,Paid,Real bug reports explained
+Books,Cryptography,Crypto 101,,,https://www.crypto101.io,Beginner,Free,Free introduction to cryptography
+Books,Cryptography,Real-World Cryptography,,,https://www.manning.com/books/real-world-cryptography,Intermediate,Paid,Cryptography as it is used today
+Books,Cryptography,"Serious Cryptography, 2nd Edition",,,https://nostarch.com/serious-cryptography-2nd-edition,Intermediate,Paid,Modern encryption explained in depth
+Books,Cryptography,Cracking Codes with Python,,,https://inventwithpython.com/cracking/,Beginner,Free and paid,Learning Python by making and breaking ciphers
+Books,Cryptography,Handbook of Applied Cryptography,,,https://cacr.uwaterloo.ca/hac/,Advanced,Free,"Classic reference, free to read online"
+Books,Cryptography,A Graduate Course in Applied Cryptography,,,https://toc.cryptobook.us/,Advanced,Free,University-level textbook
+Books,Digital forensics and malware,From Day Zero to Zero Day,,,https://nostarch.com/zero-day,Advanced,Paid,Introduction to vulnerability research
+Books,Digital forensics and malware,Practical Malware Analysis,,,https://nostarch.com/malware,Intermediate,Paid,"The standard book on analysing malware, with labs"
+Books,Digital forensics and malware,"The Ghidra Book, 2nd Edition",,,https://nostarch.com/ghidra-book-2e,Intermediate,Paid,Reverse engineering with Ghidra
+Books,Digital forensics and malware,Reverse Engineering for Beginners,,,https://beginners.re/,Intermediate,Free,Long free book on reading compiled code
+Books,Digital forensics and malware,Rootkits and Bootkits,,,https://nostarch.com/rootkits,Advanced,Paid,Malware that hides deep in the system
+Books,Foundations,The Linux Command Line,,,https://linuxcommand.org/tlcl.php,Beginner,Free,Complete free book on the shell
+Books,Foundations,Beej's Guide to Network Programming,,,https://beej.us/guide/bgnet/,Intermediate,Free,Classic guide to sockets in C
+Books,Foundations,Automate the Boring Stuff with Python,,,https://automatetheboringstuff.com,Beginner,Free,Free book on practical Python scripting
+Books,Foundations,Security Engineering by Ross Anderson,,,https://www.cl.cam.ac.uk/archive/rja14/book.html,Advanced,Free and paid,Classic textbook with free chapters
+Books,Foundations,How Cybersecurity Really Works,,,https://nostarch.com/cybersecurityreallyworks,Beginner,Paid,"Plain introduction with exercises, for complete beginners"
+Books,Foundations,"Foundations of Cybersecurity, 2nd Edition",,,https://nostarch.com/foundations-cybersecurity-2e,Beginner,Paid,Broad overview of the main ideas in security
+Books,Foundations,CyBOK: Cyber Security Body of Knowledge,,,https://www.cybok.org/,Advanced,Free,"Free reference covering the whole field, written by academics"
+Books,Foundations,Operating Systems: Three Easy Pieces,,,https://pages.cs.wisc.edu/~remzi/OSTEP/,Intermediate,Free,"How operating systems work, chapter by chapter"
+Books,Foundations,Dive into Systems,,,https://diveintosystems.org/,Intermediate,Free,"C, assembly and computer architecture"
+Books,Foundations,"Think Python, 3rd Edition",,,https://greenteapress.com/wp/think-python-3rd-edition/,Beginner,Free and paid,Learning Python from the start
+Books,Foundations,Computer Networks: A Systems Approach,,,https://book.systemsapproach.org/,Intermediate,Free,How networks are designed and why
+Books,Foundations,An Introduction to Computer Networks,,,https://intronetworks.cs.luc.edu/,Intermediate,Free,Full networking textbook
+Books,Foundations,"Linux Basics for Hackers, 2nd Edition",,,https://nostarch.com/linux-basics-hackers-2nd-edition,Beginner,Paid,Linux commands and scripting using Kali
+Books,Foundations,"How Linux Works, 3rd Edition",,,https://nostarch.com/howlinuxworks3,Intermediate,Paid,What happens under the surface of Linux
+Books,Foundations,"Practical Packet Analysis, 3rd Edition",,,https://nostarch.com/packetanalysis3,Beginner,Paid,Reading network traffic with Wireshark
+Books,Identity and access management,OAuth 2.0 Simplified,,,https://www.oauth.com,Intermediate,Free,Free guide to OAuth
+Books,Identity and access management,OAuth 2 in Action,,,https://www.manning.com/books/oauth-2-in-action,Intermediate,Paid,"How OAuth works, by building it"
+Books,"Mobile, IoT and industrial",Practical IoT Hacking,,,https://nostarch.com/practical-iot-hacking,Intermediate,Paid,Testing connected devices
+Books,Network and Active Directory testing,Penetration Testing,,,https://nostarch.com/pentesting,Beginner,Paid,Hands-on introduction to hacking in a lab
+Books,Network and Active Directory testing,"Hacking: The Art of Exploitation, 2nd Edition",,,https://nostarch.com/hacking2.htm,Advanced,Paid,How exploits work at the level of memory and code
+Books,Network and Active Directory testing,"Black Hat Python, 2nd Edition",,,https://nostarch.com/black-hat-python2E,Intermediate,Paid,Writing security tools in Python
+Books,Network and Active Directory testing,Practical Social Engineering,,,https://nostarch.com/practical-social-engineering,Intermediate,Paid,"How social engineering is done, tested and defended against"
+Books,Secure coding and DevSecOps,Building Secure and Reliable Systems,,,https://google.github.io/building-secure-and-reliable-systems/raw/toc.html,Advanced,Free,How Google engineers design secure systems
+Books,Secure coding and DevSecOps,"Threat Modeling, 2nd Edition",,,https://shostack.org/books/threat-modeling-book-2nd-edition,Intermediate,Paid,"Finding design flaws before you build, by Adam Shostack"
+Books,Secure coding and DevSecOps,API Security in Action,,,https://www.manning.com/books/api-security-in-action,Intermediate,Paid,Building APIs that hold up to attack
+Books,SOC and blue team,Evading EDR,,,https://nostarch.com/evading-edr,Advanced,Paid,How endpoint detection works inside Windows
+Books,SOC and blue team,The Practice of Network Security Monitoring,,,https://nostarch.com/nsm,Intermediate,Paid,Collecting and reading network evidence
+Books,Threat intelligence,The Art of Cyberwarfare,,,https://nostarch.com/art-cyberwarfare,Intermediate,Paid,Investigating nation state and ransomware attacks
+Books,Web security,Hacking APIs,,,https://nostarch.com/hacking-apis,Intermediate,Paid,Testing the security of web APIs
+Learning platforms,General,TryHackMe,,,https://tryhackme.com,Beginner,Free and paid,"Guided, browser based lessons and labs for beginners upwards"
+Learning platforms,General,Hack The Box Academy,,,https://academy.hackthebox.com,All levels,Free and paid,Structured modules with hands on targets
+Learning platforms,General,Cisco Networking Academy,,,https://www.netacad.com,Beginner,Free and paid,"Courses in networking, Linux and cybersecurity"
+Learning platforms,General,Cybrary,,,https://www.cybrary.it,All levels,Free and paid,Video courses and career paths
+Learning platforms,General,Google Cybersecurity Certificate,,,https://www.coursera.org/professional-certificates/google-cybersecurity,Beginner,Paid,"Beginner certificate covering security basics, Linux, SQL and Python"
+Learning platforms,General,ISC2 Certified in Cybersecurity,,,https://www.isc2.org/certifications/cc,Beginner,Free and paid,Entry level certification with official training
+Learning platforms,General,Fortinet Training Institute,,,https://training.fortinet.com,All levels,Free and paid,Self paced courses in network security
+Learning platforms,General,Microsoft Learn: Security,,,https://learn.microsoft.com/en-us/training/browse/?terms=security,All levels,Free,"Free modules on Microsoft security, identity and cloud"
+Learning platforms,General,OpenLearn: Introduction to cyber security,,,https://www.open.edu/openlearn/science-maths-technology/introduction-cyber-security-stay-safe-online/content-section-overview,Beginner,Free,Free Open University course on the basics
+Learning platforms,General,edX cybersecurity courses,,,https://www.edx.org/learn/cybersecurity,All levels,Free and paid,"University courses, many free to audit"
+Learning platforms,General,Coursera,,,https://www.coursera.org/search?query=cybersecurity,All levels,Free and paid,University and company courses
+Learning platforms,General,SANS Cyber Aces,,,https://www.sans.org/cyberaces/,Beginner,Free,"Free introduction to operating systems, networking and administration"
+Learning platforms,General,Professor Messer,,,https://www.professormesser.com,Beginner,Free and paid,"Free CompTIA A+, Network+ and Security+ video courses"
+Learning platforms,General,TCM Security Academy,,,https://tcm-sec.com/academy/,All levels,Free and paid,Practical ethical hacking and SOC courses
+Learning platforms,General,OpenSecurityTraining2,,,https://p.ost2.fyi,Advanced,Free,"Deep free courses on architecture, reversing and firmware"
+Learning platforms,General,pwn.college,,,https://pwn.college,Intermediate,Free,Free security course with challenges from Arizona State University
+Learning platforms,General,MIT OpenCourseWare: Computer Systems Security,,,https://ocw.mit.edu/courses/6-858-computer-systems-security-fall-2014/,Advanced,Free,Full university course with lectures and labs
+Learning platforms,General,CS50 Cybersecurity,,,https://cs50.harvard.edu/cybersecurity/,Beginner,Free,Harvard introduction for technical and non technical people
+Learning platforms,General,Hacker101,,,https://www.hacker101.com,Beginner,Free,HackerOne's free web security class
+Learning platforms,General,Hackers Arise,,,https://www.hackers-arise.com,All levels,Free and paid,Occupy The Web's tutorials and courses
+Learning platforms,AI security,PortSwigger: Web LLM attacks,,,https://portswigger.net/web-security/llm-attacks,Intermediate,Free,Free labs on attacking LLM features
+Learning platforms,Cloud security,AWS Skill Builder,,,https://skillbuilder.aws,All levels,Free and paid,Official AWS training
+Learning platforms,Digital forensics and malware,Malware Unicorn workshops,,,https://malwareunicorn.org,Intermediate,Free,Free reverse engineering workshops
+Learning platforms,Foundations,Linux Journey,,,https://labex.io/linuxjourney,Beginner,Free,"Short, friendly Linux lessons"
+Learning platforms,Foundations,Cloudflare Learning Center,,,https://www.cloudflare.com/learning/,Beginner,Free,"Clear explanations of DNS, TLS, DDoS and web security"
+Learning platforms,Foundations,Practical Networking,,,https://www.practicalnetworking.net,Beginner,Free,Networking explained step by step
+Learning platforms,Foundations,freeCodeCamp,,,https://www.freecodecamp.org,Beginner,Free,Free coding and information security lessons
+Learning platforms,Foundations,SQLBolt,,,https://sqlbolt.com,Beginner,Free,Interactive SQL lessons
+Learning platforms,Foundations,roadmap.sh: Cyber Security,,,https://roadmap.sh/cyber-security,Beginner,Free,Visual map of what to learn
+Learning platforms,"Governance, risk and privacy",Simply Cyber,,,https://www.simplycyber.io,Beginner,Free and paid,GRC and career training by Gerald Auger
+Learning platforms,Identity and access management,Okta Learning,,,https://learning.okta.com,All levels,Free and paid,Official Okta training
+Learning platforms,Network and Active Directory testing,Metasploit Unleashed,,,https://www.offsec.com/metasploit-unleashed/,Intermediate,Free,Free Metasploit course
+Learning platforms,Nigeria and Africa,Th3 SpaceIO,,,https://th3spaceio.com,Beginner,Free and paid,"Your own academy, blog and glossary"
+Learning platforms,Secure coding and DevSecOps,Snyk Learn,,,https://learn.snyk.io,Beginner,Free,Free secure coding lessons
+Learning platforms,SOC and blue team,Splunk training,,,https://www.splunk.com/en_us/training.html,Beginner,Free and paid,Official Splunk courses
+Learning platforms,Web security,PortSwigger Web Security Academy,,,https://portswigger.net/web-security,All levels,Free,"The best free web security course, with labs"
+Learning platforms,Web security,APIsec University,,,https://au.apisec.ai/,All levels,Free,API security courses
+Videos and playlists,General,David Bombal,Channel,David Bombal,https://www.youtube.com/@davidbombal,Beginner,Free,"Networking, hacking and career interviews"
+Videos and playlists,General,NetworkChuck,Channel,NetworkChuck,https://www.youtube.com/@NetworkChuck,Beginner,Free,Energetic IT and security tutorials
+Videos and playlists,General,The Cyber Mentor,Channel,The Cyber Mentor,https://www.youtube.com/@TCMSecurityAcademy,Beginner,Free,Practical ethical hacking lessons
+Videos and playlists,General,Computerphile,Channel,Computerphile,https://www.youtube.com/@Computerphile,Beginner,Free,Computer science explained simply
+Videos and playlists,General,John Hammond,Channel,John Hammond,https://www.youtube.com/@_JohnHammond,Intermediate,Free,CTFs and malware analysis
+Videos and playlists,General,IppSec,Channel,IppSec,https://www.youtube.com/@ippsec,Intermediate,Free,Hack The Box walkthroughs
+Videos and playlists,General,LiveOverflow,Channel,LiveOverflow,https://www.youtube.com/@LiveOverflow,Intermediate,Free,How hacking really works
+Videos and playlists,General,13Cubed,Channel,13Cubed,https://www.youtube.com/@13cubed,Intermediate,Free,Digital forensics lessons
+Videos and playlists,General,Black Hills Information Security,Channel,Black Hills Information Security,https://www.youtube.com/@BlackHillsInformationSecurity,Intermediate,Free,Webcasts by working testers
+Videos and playlists,AI security,AI Security,Playlist,CYBERWOX,https://www.youtube.com/playlist?list=PLDqMNdDvMsRkIKvQUaKn_Xj3kjVVHMjLg,Beginner,Free,10 videos
+Videos and playlists,AI security,AI Security Explained,Playlist,IBM Technology,https://www.youtube.com/playlist?list=PLOspHqNVtKADin6JGozvzSvUQFTQRdum-,Beginner,Free,31 videos
+Videos and playlists,AI security,Hacking Artificial Intelligence,Playlist,LiveOverflow,https://www.youtube.com/playlist?list=PLhixgUqwRTjzerY4bJgwpxCLyfqNYwDVB,Intermediate,Free,4 videos
+Videos and playlists,AI security,Becoming an AI Hacker,Playlist,NahamSec,https://www.youtube.com/playlist?list=PLKAaMVNxvLmCSEN7ObZXjcXMiEa4-szvG,Intermediate,Free,7 videos
+Videos and playlists,AI security,DEF CON 34 - AI Village,Playlist,DEFCONConference,https://www.youtube.com/playlist?list=PLRwri7cQMnpg,Intermediate,Free,9 videos
+Videos and playlists,AI security,What Is a Prompt Injection Attack?,Video,IBM Technology,https://www.youtube.com/watch?v=jrHRe9lSqqA,Beginner,Free,10:57
+Videos and playlists,AI security,Securing AI Agents with Zero Trust,Video,IBM Technology,https://www.youtube.com/watch?v=d8d9EZHU7fw,Beginner,Free,13:33
+Videos and playlists,AI security,Securing AI Agents: How to Prevent Hidden Prompt Injection Attacks,Video,IBM Technology,https://www.youtube.com/watch?v=5ZA1lTxTH3c,Intermediate,Free,10:08
+Videos and playlists,AI security,Ultimate Guide to Prompt Injection: Step by Step Tutorial,Video,Aikido Security,https://www.youtube.com/watch?v=oI4Ud6Jk3IM,Intermediate,Free,18:50
+Videos and playlists,Bug bounty,Zero to Bug Bounty Hero!,Playlist,InsiderPhD,https://www.youtube.com/playlist?list=PLbyncTkpno5FaAbJJ7YHvMY9wtJ9fyqCH,Beginner,Free,16 videos
+Videos and playlists,Bug bounty,New to bug hunting? Start Here,Playlist,InsiderPhD,https://www.youtube.com/playlist?list=PLbyncTkpno5FAC0DJYuJrEqHSMdudEffw,Beginner,Free,18 videos
+Videos and playlists,Bug bounty,Finding Your First Bug,Playlist,InsiderPhD,https://www.youtube.com/playlist?list=PLbyncTkpno5FZQ3ZgpHj1BdQ7XHwfvO1w,Beginner,Free,14 videos
+Videos and playlists,Bug bounty,How to Hack: A Step by Step Journey,Playlist,Bugcrowd,https://www.youtube.com/playlist?list=PLIK9nm3mu-S4aCVEkK-lTzZFNs5MPXC_F,Beginner,Free,17 videos
+Videos and playlists,Bug bounty,Bugcrowd University,Playlist,Bugcrowd,https://www.youtube.com/playlist?list=PLIK9nm3mu-S4K4jMHwtplbrE1JMg0jyN-,Beginner,Free,5 videos
+Videos and playlists,Bug bounty,Bug Bounty,Playlist,LiveOverflow,https://www.youtube.com/playlist?list=PLhixgUqwRTjxKYsPTegCyL5adZaq5eILt,Intermediate,Free,43 videos
+Videos and playlists,Bug bounty,Bug bounty live hack events,Playlist,STÖK,https://www.youtube.com/playlist?list=PLF7JR1a3dLOMtaSQDK3IITFWLwMUDbdeG,Intermediate,Free,13 videos
+Videos and playlists,Bug bounty,DEF CON 34 - Bug Bounty Village,Playlist,DEFCONConference,https://www.youtube.com/playlist?list=PLGjyN9SQOS1M,Intermediate,Free,14 videos
+Videos and playlists,Bug bounty,Beginner Bug Bounty Course | Web Application Hacking,Video,Ryan John,https://www.youtube.com/watch?v=wMO_My5gsDI,Beginner,Free,4:52:12
+Videos and playlists,Bug bounty,Beginner to Advanced Bug Bounty Hunting Course | 2022,Video,Ryan John,https://www.youtube.com/watch?v=Rp69edBmFFo,Beginner,Free,11:20:15
+Videos and playlists,Bug bounty,Wiz Bug Bounty Masterclass | Complete Ethical Hacking Course (Free),Video,Wiz,https://www.youtube.com/watch?v=G3t1JkCqfVg,Beginner,Free,3:40:00
+Videos and playlists,Bug bounty,The No BS Bug Bounty & Web Hacking Roadmap,Video,NahamSec,https://www.youtube.com/watch?v=AMQq06WUMVk,Beginner,Free,14:35
+Videos and playlists,Bug bounty,Practical Bug Bounty,Video,The Cyber Mentors,https://www.youtube.com/watch?v=wS2z5lt34Cc,Beginner,Free,4:45:52
+Videos and playlists,Careers,Become a HACKER,Playlist,NetworkChuck,https://www.youtube.com/playlist?list=PLIhvC56v63ILFXdeoBwVOWreRBEoZ2C3o,Beginner,Free,5 videos
+Videos and playlists,Careers,Cybersecurity Career Success,Playlist,The Cyber Mentors,https://www.youtube.com/playlist?list=PLLKT__MCUeiy7sIol6GNbv_9NasbelqGK,Beginner,Free,44 videos
+Videos and playlists,Careers,"I Want to Be a SOC Analyst, What Do I Do?",Playlist,"Simply Cyber - Gerald Auger, PhD",https://www.youtube.com/playlist?list=PL4Q-ttyNIRAomhB6uWAob2RWMwCNlQ6UY,Beginner,Free,23 videos
+Videos and playlists,Careers,I have NO IT Background and Want to Get Into Cybersecurity,Playlist,"Simply Cyber - Gerald Auger, PhD",https://www.youtube.com/playlist?list=PL4Q-ttyNIRAq4c6qe0AT9Yi_NfnSjkMzu,Beginner,Free,21 videos
+Videos and playlists,Careers,Cyber Security Specialisations,Playlist,UnixGuy | Cyber Security,https://www.youtube.com/playlist?list=PLdI5VHN89i7XgaT-dWsthpAKOmjAF3gCR,Beginner,Free,15 videos
+Videos and playlists,Careers,Watch This Before Becoming a SOC Analyst in 2026,Video,UnixGuy | Cyber Security,https://www.youtube.com/watch?v=B1XIhI0oyDU,Beginner,Free,27:22
+Videos and playlists,Careers,Become a Cyber Forensic Investigator (Beginners DFIR Roadmap 2026),Video,UnixGuy | Cyber Security,https://www.youtube.com/watch?v=eekzaI0UFDA,Beginner,Free,16:04
+Videos and playlists,Careers,6 Levels of IAM Engineer: The Cybersecurity Career Nobody Is Training For,Video,Chris Schwenk | Tech Jobber,https://www.youtube.com/watch?v=rqLON23RSxs,Beginner,Free,12:09
+Videos and playlists,Careers,Fastest Way to Learn Identity and Access Management (IAM) and ACTUALLY get a job (Updated 2026),Video,UnixGuy | Cyber Security,https://www.youtube.com/watch?v=fvs2MHfagcs,Beginner,Free,35:17
+Videos and playlists,Careers,How to Become a GRC Analyst in 2025! (Beginner Roadmap),Video,Cyber with Ben,https://www.youtube.com/watch?v=qqRg08Axo7g,Beginner,Free,10:02
+Videos and playlists,Careers,So you want to work in GRC? WATCH THIS NOW!,Video,"Simply Cyber - Gerald Auger, PhD",https://www.youtube.com/watch?v=BwjqbcOf8JQ,Beginner,Free,19:12
+Videos and playlists,Careers,How I Would Start Cybersecurity in 2026 (If Starting From Zero),Video,Luke Gough,https://www.youtube.com/watch?v=qAztehdV6VQ,Beginner,Free,16:21
+Videos and playlists,Careers,Which Cyber Security Job Is Right for You? (Full Career Path Breakdown),Video,Cyber with Ben,https://www.youtube.com/watch?v=Gfy8Ng1-ccI,Beginner,Free,11:51
+Videos and playlists,Careers,The Complete Cybersecurity Roadmap: Land a Cybersecurity Job in 10 Months,Video,Programming with Mosh,https://www.youtube.com/watch?v=v7BNtpw53AA,Beginner,Free,5:54
+Videos and playlists,Careers,How I got 2 Cybersecurity Jobs in the UK from Nigeria,Video,Tech and Beyond,https://www.youtube.com/watch?v=nqWh21HTfVM,Beginner,Free,16:25
+Videos and playlists,Careers,How to get started in Cyber Security in 2024 | A Nigerian's Perspective,Video,SE CYBERSAFE,https://www.youtube.com/watch?v=X6SOZ6ron4A,Beginner,Free,29:16
+Videos and playlists,Certifications,CompTIA Security+ SY0-801 (V8) Training Course,Playlist,Professor Messer,https://www.youtube.com/playlist?list=PLXY09CXRPFg0,Beginner,Free,39 videos
+Videos and playlists,Certifications,CompTIA SY0-701 Security+ Study Groups,Playlist,Professor Messer,https://www.youtube.com/playlist?list=PLG49S3nxzAnlmSGiDiVBF7Tr-tGLQhqyA,Beginner,Free,37 videos
+Videos and playlists,Certifications,CompTIA N10-009 Network+ Study Groups,Playlist,Professor Messer,https://www.youtube.com/playlist?list=PLG49S3nxzAnkixh3B2qU_tkzZri-3X0bn,Beginner,Free,29 videos
+Videos and playlists,Certifications,CompTIA A+ 220-1201 Study Group,Playlist,Professor Messer,https://www.youtube.com/playlist?list=PLG49S3nxzAnmBEJ6q9_0shRldwuJlHuUS,Beginner,Free,20 videos
+Videos and playlists,Certifications,CompTIA A+ 220-1202 Study Group,Playlist,Professor Messer,https://www.youtube.com/playlist?list=PLG49S3nxzAnlLZsWd16Me1ZEI5OeCbdud,Beginner,Free,20 videos
+Videos and playlists,Certifications,Certifications,Playlist,UnixGuy | Cyber Security,https://www.youtube.com/playlist?list=PLdI5VHN89i7WyVaY_5unaPOPxYaY5UJmO,Beginner,Free,16 videos
+Videos and playlists,Certifications,Hack The Box: CPTS Study Series,Playlist,NetworkChuck,https://www.youtube.com/playlist?list=PLIhvC56v63II4HZ9S4DK9sXo3r--bEJJd,Intermediate,Free,4 videos
+Videos and playlists,Certifications,@TJ_Null’s OSCP Prep,Playlist,IppSec,https://www.youtube.com/playlist?list=PLidcsTyj9JXK-fnabFLVEvHinQ14Jy5tf,Intermediate,Free,48 videos
+Videos and playlists,Certifications,Unofficial CPTS Prep,Playlist,IppSec,https://www.youtube.com/playlist?list=PLidcsTyj9JXItWpbRtTg6aDEj10_F17x5,Intermediate,Free,22 videos
+Videos and playlists,Certifications,Linux Foundation Certified SysAdmin (LFCS),Playlist,Learn Linux TV,https://www.youtube.com/playlist?list=PLdEk-I2F7u14,Intermediate,Free,60 videos
+Videos and playlists,Certifications,SC-300 Study Playlist,Playlist,John Savill's Technical Training,https://www.youtube.com/playlist?list=PLlVtbbG169nGj4rfaMUQiKiBZNDlxoo0y,Intermediate,Free,14 videos
+Videos and playlists,Certifications,AZ-500 Study Playlist,Playlist,John Savill's Technical Training,https://www.youtube.com/playlist?list=PLlVtbbG169nHw9T1L_CiLxC-DTwKu-BZG,Intermediate,Free,32 videos
+Videos and playlists,Certifications,AZ-500 Exam Cram,Playlist,Inside Cloud and Security,https://www.youtube.com/playlist?list=PL7XJSuT7Dq_WwvvTjQZxma9xGyN1Yrpkf,Intermediate,Free,15 videos
+Videos and playlists,Certifications,CISA Exam Prep 2026,Playlist,Inside Cloud and Security,https://www.youtube.com/playlist?list=PL7XJSuT7Dq_UvA2knww9Rlzz2JHUpeOAb,Intermediate,Free,10 videos
+Videos and playlists,Certifications,CISSP,Playlist,Andrew Ramdayal,https://www.youtube.com/playlist?list=PLdC3YQR4lNFLHJh_lOd2QMovHjhEdTFjN,Advanced,Free,17 videos
+Videos and playlists,Certifications,SC-100 Study Playlist,Playlist,John Savill's Technical Training,https://www.youtube.com/playlist?list=PLlVtbbG169nHcbeVtWUfP8BeEjGniBJeb,Advanced,Free,13 videos
+Videos and playlists,Certifications,"SC-900 Microsoft Security, Compliance, and Identity Fundamentals Study Cram V2",Video,John Savill's Technical Training,https://www.youtube.com/watch?v=-FJqb60wPSY,Beginner,Free,1:59:31
+Videos and playlists,Certifications,CompTIA Security+ SY0-701 - DOMAIN 1 COMPLETE,Video,Inside Cloud and Security,https://www.youtube.com/watch?v=SmzTNZwJnIw,Beginner,Free,1:58:25
+Videos and playlists,Certifications,The Complete CompTIA Security+ SY0 701 Crash Course,Video,François B. Arthanas,https://www.youtube.com/watch?v=B3JSuOpn40A,Beginner,Free,2:01:50
+Videos and playlists,Certifications,CompTIA Security+ (SY0-701) - Full-Length Practice Exam,Video,Certification Cynergy,https://www.youtube.com/watch?v=7m2EUmQ6V7k,Beginner,Free,3:06:48
+Videos and playlists,Certifications,How to Pass Your SY0-701 Security+ Exam in 2026,Video,Professor Messer,https://www.youtube.com/watch?v=KiEptGbnEBc,Beginner,Free,10:07
+Videos and playlists,Certifications,AWS Security Specialty Certification Full Course,Video,Computer Networks Decoded,https://www.youtube.com/watch?v=9CoMa2D7LwI,Intermediate,Free,5:59:36
+Videos and playlists,Certifications,AZ-500 Full Course | Microsoft Azure Security Certification Training,Video,A Guide to Cloud & AI,https://www.youtube.com/watch?v=m1VWSWlrJa8,Intermediate,Free,5:14:31
+Videos and playlists,Certifications,AZ-500 Microsoft Azure Security Technologies Study Cram,Video,John Savill's Technical Training,https://www.youtube.com/watch?v=6vISzj-z8k4,Intermediate,Free,2:54:49
+Videos and playlists,Certifications,SC-300 Microsoft Identity and Access Administrator Study Cram,Video,John Savill's Technical Training,https://www.youtube.com/watch?v=LGpgqRVG65g,Intermediate,Free,2:43:29
+Videos and playlists,Certifications,CISSP Exam Cram Full Course (All 8 Domains) - Good for exam in 2026!,Video,Inside Cloud and Security,https://www.youtube.com/watch?v=_nyZhYnCNLA,Advanced,Free,7:56:28
+Videos and playlists,Certifications,CCSP Exam Cram (Full Training Course - All 6 Domains),Video,Inside Cloud and Security,https://www.youtube.com/watch?v=kFZWMZIy5LM,Advanced,Free,11:42:59
+Videos and playlists,Certifications,Kubernetes CKS Full Course Theory + Practice + Browser Scenarios,Video,Killer Shell,https://www.youtube.com/watch?v=d9xfB5qaOfg,Advanced,Free,11:06:40
+Videos and playlists,Cloud security,Introduction to Cloud Security,Playlist,SANS Cloud Security,https://www.youtube.com/playlist?list=PLsfnCRA9QVnSj4gbP5W1W1CXjPRhe1oE2,Beginner,Free,24 videos
+Videos and playlists,Cloud security,Cloud Security,Playlist,CYBERWOX,https://www.youtube.com/playlist?list=PLDqMNdDvMsRn_ocTwQJR_eXMnv6K2I8eV,Beginner,Free,22 videos
+Videos and playlists,Cloud security,Getting Started with Azure,Playlist,John Savill's Technical Training,https://www.youtube.com/playlist?list=PLlVtbbG169nETlTE5AsN-AZZllMzll5Sk,Beginner,Free,8 videos
+Videos and playlists,Cloud security,Cloud Security Fundamentals,Playlist,Cloud Security Podcast,https://www.youtube.com/playlist?list=PLrU93JvkXVl43V56YAIRrROdr2VxC_iUO,Beginner,Free,42 videos
+Videos and playlists,Cloud security,Start your Cloud Journey here! ☁️,Playlist,Tech With Lucy,https://www.youtube.com/playlist?list=PLWBfjpfzscb7MKXYFp-ZqY2iFrEub6j4q,Beginner,Free,17 videos
+Videos and playlists,Cloud security,AWS Cloud Projects 🛠,Playlist,Tech With Lucy,https://www.youtube.com/playlist?list=PLWBfjpfzscb7rCHCeZHZgm5PgifCZdr1M,Beginner,Free,13 videos
+Videos and playlists,Cloud security,Hands-On Workshops,Playlist,SANS Cloud Security,https://www.youtube.com/playlist?list=PLsfnCRA9QVnSU9CNBr3God7aSDI8xYDg2,Intermediate,Free,19 videos
+Videos and playlists,Cloud security,Cloud Security Monitoring & Threat Detection,Playlist,SANS Cloud Security,https://www.youtube.com/playlist?list=PLsfnCRA9QVnSRsuKh2aXRfFR9LpWNSuiM,Intermediate,Free,7 videos
+Videos and playlists,Cloud security,AWS Security Labs,Playlist,CYBERWOX,https://www.youtube.com/playlist?list=PLDqMNdDvMsRlHL9ziGW66iQiuJ32NvvXb,Intermediate,Free,10 videos
+Videos and playlists,Cloud security,AWS Cloud Pentesting,Playlist,Cloud Security Podcast,https://www.youtube.com/playlist?list=PLrU93JvkXVl4nNuHpRUsyH4xz7wO1-wXx,Intermediate,Free,6 videos
+Videos and playlists,Cloud security,AWS Tutorial For Beginners | AWS Full Course - Learn AWS In 10 Hours | AWS Training | Edureka,Video,edureka!,https://www.youtube.com/watch?v=k1RI5locZE4,Beginner,Free,9:28:40
+Videos and playlists,Cloud security,How to ACTUALLY Learn Cloud Security (Complete Beginners Guide),Video,Tech With Lucy,https://www.youtube.com/watch?v=gblkOr7phK8,Beginner,Free,9:09
+Videos and playlists,Cloud security,AWS IAM Core Concepts You NEED to Know,Video,Be A Better Dev,https://www.youtube.com/watch?v=_ZCTvmaPgao,Beginner,Free,21:40
+Videos and playlists,Cryptography,Mike Pound on Computerphile,Playlist,Computerphile,https://www.youtube.com/playlist?list=PLzH6n4zXuckqbjBDsA_Hc-q5hI2lGml1F,Beginner,Free,30 videos
+Videos and playlists,Cryptography,Practical TLS - Free Lessons from my SSL Deep Dive training course,Playlist,Practical Networking,https://www.youtube.com/playlist?list=PLIFyRwBY_4bTwRX__Zn4-letrtpSj1mzY,Intermediate,Free,24 videos
+Videos and playlists,Cryptography,7 Cryptography Concepts EVERY Developer Should Know,Video,Fireship,https://www.youtube.com/watch?v=NuyzuNBFWxQ,Beginner,Free,11:55
+Videos and playlists,Cryptography,"Cryptography for Beginners - Full Python Course (SHA-256, AES, RSA, Passwords)",Video,freeCodeCamp.org,https://www.youtube.com/watch?v=kb_scuDUHls,Beginner,Free,49:53
+Videos and playlists,Cryptography,Cryptography: Crash Course Computer Science #33,Video,CrashCourse,https://www.youtube.com/watch?v=jhXCTbFnK8o,Beginner,Free,12:33
+Videos and playlists,Cryptography,TLS Handshake Explained - Computerphile,Video,Computerphile,https://www.youtube.com/watch?v=86cQJ0MMses,Beginner,Free,16:59
+Videos and playlists,Cryptography,Public Key Cryptography - Computerphile,Video,Computerphile,https://www.youtube.com/watch?v=GSIDS_lvRv4,Beginner,Free,6:20
+Videos and playlists,Cryptography,Secret Key Exchange (Diffie-Hellman) - Computerphile,Video,Computerphile,https://www.youtube.com/watch?v=NmM9HA2MQGI,Beginner,Free,8:40
+Videos and playlists,Cryptography,Post Quantum Cryptography - Computerphile,Video,Computerphile,https://www.youtube.com/watch?v=_MoRcYLN-7U,Beginner,Free,13:27
+Videos and playlists,Cryptography,End to End Encryption (E2EE) - Computerphile,Video,Computerphile,https://www.youtube.com/watch?v=jkV1KEJGKRA,Beginner,Free,8:12
+Videos and playlists,Cryptography,Prime Numbers & RSA Encryption Algorithm - Computerphile,Video,Computerphile,https://www.youtube.com/watch?v=JD72Ry60eP4,Beginner,Free,15:06
+Videos and playlists,Cryptography,Lecture 1: Introduction to Cryptography by Christof Paar,Video,Introduction to Cryptography by Christof Paar,https://www.youtube.com/watch?v=2aHkqB2-46k,Intermediate,Free,1:17:25
+Videos and playlists,Cryptography,TLS Handshake - EVERYTHING that happens when you visit an HTTPS website,Video,Practical Networking,https://www.youtube.com/watch?v=ZkL10eoG1PY,Intermediate,Free,27:59
+Videos and playlists,CTF practice,TryHackMe,Playlist,John Hammond,https://www.youtube.com/playlist?list=PL1H1sBF1VAKUOm3WyiZ-m2Oqwku4Xp6if,Beginner,Free,39 videos
+Videos and playlists,CTF practice,PicoCTF 2019,Playlist,John Hammond,https://www.youtube.com/playlist?list=PL1H1sBF1VAKUmJio8DWjY0tHLwf3bl2ku,Beginner,Free,17 videos
+Videos and playlists,CTF practice,HTB for Beginners 🧠,Playlist,Hack The Box,https://www.youtube.com/playlist?list=PLvrX-Ob08KZJ6rAVcauUPBVNS6puaYtI9,Beginner,Free,11 videos
+Videos and playlists,CTF practice,Learn with HTB,Playlist,Hack The Box,https://www.youtube.com/playlist?list=PLvrX-Ob08KZKCy3gxaX06IsUQ5KgdB9sc,Beginner,Free,30 videos
+Videos and playlists,CTF practice,CTF - Nix - Easy,Playlist,IppSec,https://www.youtube.com/playlist?list=PLidcsTyj9JXJfpkDrttTdk1MNT6CDwVZF,Intermediate,Free,108 videos
+Videos and playlists,CTF practice,CTF - Windows - Easy,Playlist,IppSec,https://www.youtube.com/playlist?list=PLidcsTyj9JXL4Jv6u9qi8TcUgsNoKKHNn,Intermediate,Free,31 videos
+Videos and playlists,CTF practice,CTF - Nix - Medium,Playlist,IppSec,https://www.youtube.com/playlist?list=PLidcsTyj9JXJKC2u55YVa5aMDBRXsawhr,Intermediate,Free,127 videos
+Videos and playlists,CTF practice,CTF - Windows - Medium,Playlist,IppSec,https://www.youtube.com/playlist?list=PLidcsTyj9JXI9E9dT1jgXxvTOi7Pq_2c5,Intermediate,Free,40 videos
+Videos and playlists,CTF practice,CTF video write-ups,Playlist,LiveOverflow,https://www.youtube.com/playlist?list=PLhixgUqwRTjywPzsTYz28I-qezFOSaUYz,Intermediate,Free,50 videos
+Videos and playlists,Digital forensics,Intro to Digital Forensics,Playlist,The Cyber Mentors,https://www.youtube.com/playlist?list=PLLKT__MCUeix0GnPaWo7lIl3Y6ANBCexU,Beginner,Free,17 videos
+Videos and playlists,Digital forensics,Introduction to Windows Forensics,Playlist,13Cubed,https://www.youtube.com/playlist?list=PLlv3b9B16ZadqDQH0lTRO4kqn2P1g9Mve,Beginner,Free,22 videos
+Videos and playlists,Digital forensics,Think DFIRently - How to Start in DFIR,Playlist,SANS Digital Forensics and Incident Response,https://www.youtube.com/playlist?list=PLfouvuAjspTq3Z8kS5OjFTJb5qBvbhMJ1,Beginner,Free,9 videos
+Videos and playlists,Digital forensics,Introduction to Memory Forensics,Playlist,13Cubed,https://www.youtube.com/playlist?list=PLlv3b9B16Zaf-uDlgouB0DMiPNYU_sJFN,Intermediate,Free,12 videos
+Videos and playlists,Digital forensics,Digital Forensics,Playlist,13Cubed,https://www.youtube.com/playlist?list=PLlv3b9B16ZacikAtT8NDXpNbGqU8vU4CE,Intermediate,Free,120 videos
+Videos and playlists,Digital forensics,POV: You Learn Digital Forensics,Video,dzuma,https://www.youtube.com/watch?v=V52bRPLm_Ls,Beginner,Free,20:01
+Videos and playlists,Digital forensics,A Practical Intro to Digital Forensics,Video,The Cyber Mentors,https://www.youtube.com/watch?v=umB4WlfQ1JY,Beginner,Free,46:52
+Videos and playlists,Digital forensics,Free Short Course: Digital Forensics (Updated) - Module 1,Video,ITMastersCSU,https://www.youtube.com/watch?v=s01A-yqOby8,Beginner,Free,1:40:42
+Videos and playlists,Digital forensics,Is your PC hacked? RAM Forensics with Volatility,Video,PC Security Channel,https://www.youtube.com/watch?v=VK3fvNFGAzE,Beginner,Free,14:29
+Videos and playlists,Digital forensics,Introduction to Memory Forensics with Volatility 3,Video,DFIRScience,https://www.youtube.com/watch?v=Uk3DEgY5Ue8,Intermediate,Free,32:00
+Videos and playlists,Digital forensics,Memory Forensics with Volatility | HackerSploit Blue Team Series,Video,Akamai Developers,https://www.youtube.com/watch?v=2S_pi9qnIo8,Intermediate,Free,34:46
+Videos and playlists,Digital forensics,Rapid Windows Memory Analysis with Volatility 3,Video,John Hammond,https://www.youtube.com/watch?v=EqGoGwVCVwM,Intermediate,Free,15:22
+Videos and playlists,Digital forensics,Investigating Malware Using Memory Forensics - A Practical Approach,Video,Black Hat,https://www.youtube.com/watch?v=BMFCdAGxVN4,Advanced,Free,1:03:22
+Videos and playlists,Foundations,Cybersecurity 101,Playlist,The Cyber Mentors,https://www.youtube.com/playlist?list=PLLKT__MCUeixHdi68-r0jjPyzYvLOzwdZ,Beginner,Free,22 videos
+Videos and playlists,Foundations,CIS 211 - Windows Server Course,Playlist,Josh Madakor,https://www.youtube.com/playlist?list=PLqBeiU46hx1HUPSlbpdYq7Dryqi7SDrkj,Beginner,Free,13 videos
+Videos and playlists,Foundations,Cybersecurity Architecture Series,Playlist,IBM Technology,https://www.youtube.com/playlist?list=PLOspHqNVtKADkWLFt9OcziQF7EatuANSY,Beginner,Free,10 videos
+Videos and playlists,Foundations,Cybersecurity Explained,Playlist,IBM Technology,https://www.youtube.com/playlist?list=PLOspHqNVtKADRD_mso6us7QpiSJ9AlY5r,Beginner,Free,22 videos
+Videos and playlists,Foundations,Homelab,Playlist,The Taggart Institute,https://www.youtube.com/playlist?list=PLlfDtLAF5S2TxsYLKCNppHaHYMPafzfiu,Beginner,Free,10 videos
+Videos and playlists,Foundations,Cyber Security Training for Beginners,Playlist,UnixGuy | Cyber Security,https://www.youtube.com/playlist?list=PLdI5VHN89i7UMKZA9ZJwVrP5Wpk9Csecw,Beginner,Free,6 videos
+Videos and playlists,Foundations,Harvard CS50’s Intro to Cybersecurity – Full University Course,Video,freeCodeCamp.org,https://www.youtube.com/watch?v=9HOpanT0GRs,Beginner,Free,7:44:27
+Videos and playlists,Foundations,Cyber Security Full course - 11 Hours | Cyber Security Training For Beginners | Edureka,Video,edureka!,https://www.youtube.com/watch?v=lpa8uy4DyMo,Beginner,Free,11:03:33
+Videos and playlists,Foundations,Cyber Security Full Course for Beginner,Video,My CS,https://www.youtube.com/watch?v=U_P23SqJaDc,Beginner,Free,4:58:59
+Videos and playlists,Foundations,Cyber Security Course 2026 [FREE]| Cyber Security Full Course For Beginners 2026 | Simplilearn,Video,Simplilearn,https://www.youtube.com/watch?v=WO7wP3QaJ_g,Beginner,Free,6:58:18
+Videos and playlists,Foundations,Cybersecurity and Zero Trust,Video,IBM Technology,https://www.youtube.com/watch?v=FMMWSLIcaME,Beginner,Free,17:59
+Videos and playlists,Foundations,Zero Trust - CompTIA Security+ SY0-701 - 1.2,Video,Professor Messer,https://www.youtube.com/watch?v=zC_Pndpg8-c,Beginner,Free,10:05
+Videos and playlists,Foundations,Build Your Own Cybersecurity Lab at Home (For FREE),Video,With Sandra,https://www.youtube.com/watch?v=izmCJlJEvQw,Beginner,Free,8:34
+Videos and playlists,Foundations,How to build a Beginner cyber home lab using ONE LAPTOP only!,Video,The Social Dork | Cyber Security,https://www.youtube.com/watch?v=QN_7pngcw6o,Beginner,Free,8:08
+Videos and playlists,Foundations,What Is Zero Trust Architecture (ZTA) ? NIST 800-207 Explained,Video,The CISO Perspective,https://www.youtube.com/watch?v=5Kq64vOgE10,Intermediate,Free,9:30
+Videos and playlists,"Governance, risk and privacy",AI Ethics and Governance Explained,Playlist,IBM Technology,https://www.youtube.com/playlist?list=PLOspHqNVtKABEKVgWGrf6_x6OQYnYnCiM,Beginner,Free,17 videos
+Videos and playlists,"Governance, risk and privacy",GRC,Playlist,UnixGuy | Cyber Security,https://www.youtube.com/playlist?list=PLdI5VHN89i7Uf9WHhza4W39USmRyetHah,Beginner,Free,10 videos
+Videos and playlists,"Governance, risk and privacy",Compliance in the Cloud,Playlist,SANS Cloud Security,https://www.youtube.com/playlist?list=PLsfnCRA9QVnQLVYty_gtrZ4r5_H8g5ph3,Intermediate,Free,14 videos
+Videos and playlists,"Governance, risk and privacy","GRC Analyst Masterclass : Build Policies, Manage Risks, and Ensure Compliance",Video,Prabh Nair,https://www.youtube.com/watch?v=JswwHeEqBIc,Beginner,Free,2:13:35
+Videos and playlists,"Governance, risk and privacy",What is ISO/IEC 27001? Guide to Information Security Management Systems,Video,ISO,https://www.youtube.com/watch?v=jPA6gbsT2IQ,Beginner,Free,8:17
+Videos and playlists,"Governance, risk and privacy",ISO 27001 Basics: Everything You Need to Get Certified,Video,risk3sixty,https://www.youtube.com/watch?v=AJbK3jH677k,Beginner,Free,43:38
+Videos and playlists,"Governance, risk and privacy",CertMike Explains NIST Cybersecurity Framework,Video,Mike Chapple,https://www.youtube.com/watch?v=_KXqDNVmpu8,Beginner,Free,4:36
+Videos and playlists,"Governance, risk and privacy",Overview - NIST Cybersecurity Framework 2.0,Video,Optic Cyber,https://www.youtube.com/watch?v=f-6J7-WqcGE,Beginner,Free,5:43
+Videos and playlists,"Governance, risk and privacy",Building a Cybersecurity Framework,Video,IBM Technology,https://www.youtube.com/watch?v=Ula3TG8QS7g,Beginner,Free,8:27
+Videos and playlists,"Governance, risk and privacy",NIST CSF 2.0 Framework Training - IT/Cybersecurity Audit and Compliance Training,Video,Your IT Career with Dr. Peju,https://www.youtube.com/watch?v=Pz7enIMx39s,Beginner,Free,1:11:05
+Videos and playlists,"Governance, risk and privacy",ISO 27001:2022 Implementation: From Start to Finish with Case Study,Video,Prabh Nair,https://www.youtube.com/watch?v=tvd1MUf3aHE,Intermediate,Free,50:11
+Videos and playlists,"Governance, risk and privacy",ISO27001:2022 Lead Implementor Course | Part-1 | Full Course 2022 Update,Video,INFOCUSIT,https://www.youtube.com/watch?v=5oKMf9g-Bo4,Intermediate,Free,1:24:47
+Videos and playlists,Identity and access management,Identity in a Minute,Playlist,OktaDev,https://www.youtube.com/playlist?list=PLshTZo9V1-aHPyYQeq7skl2Y8lcANtvcI,Beginner,Free,29 videos
+Videos and playlists,Identity and access management,Identity Explained,Playlist,OktaDev,https://www.youtube.com/playlist?list=PLshTZo9V1-aEgjy9YxxlDVpsTDhQVlxZ1,Beginner,Free,9 videos
+Videos and playlists,Identity and access management,Microsoft Entra ID Governance,Playlist,Microsoft Security,https://www.youtube.com/playlist?list=PL3ZTgFEc7LyuScsuI2si5fP6ZT6OMpSOW,Intermediate,Free,10 videos
+Videos and playlists,Identity and access management,Microsoft Entra ID Protection,Playlist,Microsoft Security,https://www.youtube.com/playlist?list=PL3ZTgFEc7Lyvgqywy5KvqYcFYpDSBj-qm,Intermediate,Free,5 videos
+Videos and playlists,Identity and access management,Phishing Resistant Authentication in Microsoft Entra ID,Playlist,Microsoft Security,https://www.youtube.com/playlist?list=PL3ZTgFEc7LysTnItcN7SJnJ6wpPJif2-k,Intermediate,Free,12 videos
+Videos and playlists,Identity and access management,Identity Provisioning,Playlist,Microsoft Security,https://www.youtube.com/playlist?list=PL3ZTgFEc7LyuKzO0Qy2bPwKiQebe7RlCh,Intermediate,Free,13 videos
+Videos and playlists,Identity and access management,Microsoft Entra Verified ID,Playlist,Microsoft Security,https://www.youtube.com/playlist?list=PL3ZTgFEc7LyvO4Jz0Nz5XKw662xw4-bWq,Intermediate,Free,13 videos
+Videos and playlists,Identity and access management,Microsoft Zero Trust Workshop,Playlist,Microsoft Security,https://www.youtube.com/playlist?list=PL3ZTgFEc7LyuZlK_W0nUN_VV6hscz-rQP,Intermediate,Free,8 videos
+Videos and playlists,Identity and access management,Entra ID/Azure AD Videos,Playlist,John Savill's Technical Training,https://www.youtube.com/playlist?list=PLlVtbbG169nHdXukhQtg62RTqgoUmfYnY,Intermediate,Free,99 videos
+Videos and playlists,Identity and access management,Identity and Access Management (IAM) in Cloud,Playlist,Cloud Security Podcast,https://www.youtube.com/playlist?list=PLrU93JvkXVl6TCSEQa158B7nC_KLhpWgS,Intermediate,Free,19 videos
+Videos and playlists,Identity and access management,OAuth Happy Hour,Playlist,OktaDev,https://www.youtube.com/playlist?list=PLshTZo9V1-aEWKlZ_FoaSks1_1U3Xu9ZF,Advanced,Free,16 videos
+Videos and playlists,Identity and access management,Active Directory Explained in 5 minutes,Video,Connected Cookie,https://www.youtube.com/watch?v=OfXJlmuoc20,Beginner,Free,5:44
+Videos and playlists,Identity and access management,Identity and Access Management - CompTIA Security+ SY0-701 - 4.6,Video,Professor Messer,https://www.youtube.com/watch?v=ZoOyyqhptik,Beginner,Free,12:46
+Videos and playlists,Identity and access management,Cybersecurity Architecture: Who Are You? Identity and Access Management,Video,IBM Technology,https://www.youtube.com/watch?v=5uNifnVlBy4,Beginner,Free,31:15
+Videos and playlists,Identity and access management,An Illustrated Guide to OAuth and OpenID Connect,Video,OktaDev,https://www.youtube.com/watch?v=t18YB3xDfXI,Beginner,Free,16:36
+Videos and playlists,Identity and access management,OAuth 2 Explained In Simple Terms,Video,ByteByteGo,https://www.youtube.com/watch?v=ZV5yTm4pT8g,Beginner,Free,4:32
+Videos and playlists,Identity and access management,OAuth 2.0 and OpenID Connect (in plain English),Video,OktaDev,https://www.youtube.com/watch?v=996OiexHze0,Beginner,Free,1:02:17
+Videos and playlists,Identity and access management,OAuth 2.0 explained with examples,Video,ByteMonk,https://www.youtube.com/watch?v=ZDuRmhLSLOY,Beginner,Free,10:03
+Videos and playlists,Identity and access management,Taming Kerberos - Computerphile,Video,Computerphile,https://www.youtube.com/watch?v=qW361k3-BtU,Beginner,Free,16:06
+Videos and playlists,Identity and access management,Microsoft Entra MADE EASY For Beginners!,Video,Jonathan Edwards,https://www.youtube.com/watch?v=TwwMVATsUA4,Beginner,Free,53:05
+Videos and playlists,Identity and access management,Microsoft Entra ID Beginner's Tutorial (Azure Active Directory),Video,Microsoft Mechanics,https://www.youtube.com/watch?v=0qZzcK1mHwA,Beginner,Free,12:55
+Videos and playlists,Identity and access management,Microsoft Entra ID The Complete Beginners Guide,Video,Andy Malone MVP,https://www.youtube.com/watch?v=ThT3n2Yass4,Beginner,Free,33:48
+Videos and playlists,Identity and access management,OKTA Training | OKTA Online Course | Learn OKTA In 4 Hours | OKTA Tutorial - MindMajix,Video,MindMajix,https://www.youtube.com/watch?v=fIhEG9FUQDQ,Beginner,Free,4:03:19
+Videos and playlists,Identity and access management,"2026 Okta IAM Full Course for Beginners: What is Okta, How It Works & Free Trial Setup #okta 2026",Video,Cloud Knowledge by Shivam Tiwari,https://www.youtube.com/watch?v=FCr-KgI0t7g,Beginner,Free,21:37
+Videos and playlists,Identity and access management,I Bet Nobody Has Ever Explained the Security (IAM) Ecosystem Like This Before,Video,Cloud X Berry,https://www.youtube.com/watch?v=JmZznmi2JVY,Beginner,Free,28:28
+Videos and playlists,Identity and access management,"SAML vs OpenID Connect, Explained in Plain English",Video,Identity in Plain English,https://www.youtube.com/watch?v=XXEcY3dfFns,Beginner,Free,12:00
+Videos and playlists,Identity and access management,SAML Overview,Video,F5 DevCentral Community,https://www.youtube.com/watch?v=i8wFExDSZv0,Beginner,Free,10:22
+Videos and playlists,Identity and access management,Say Goodbye to Passwords: Passkeys Explained Simply,Video,Ask Leo!,https://www.youtube.com/watch?v=QYdHm7zoF_M,Beginner,Free,19:18
+Videos and playlists,Identity and access management,"Passkeys are good, actually",Video,ThioJoe,https://www.youtube.com/watch?v=obYoyflHOYg,Beginner,Free,10:58
+Videos and playlists,Identity and access management,CyberArk Tutorial | Explore CyberArk In An Hour [CyberArk Tutorial For Beginners] - Mindmajix,Video,MindMajix,https://www.youtube.com/watch?v=Aj9o8xSs6_0,Beginner,Free,1:06:02
+Videos and playlists,Identity and access management,Want to MASTER CyberArk? Watch This Complete Masterclass,Video,InfosecTrain,https://www.youtube.com/watch?v=cvUtXxe8zS0,Beginner,Free,50:08
+Videos and playlists,Identity and access management,Implement an identity management solution Part 1 | SC-300 | Episode 3,Video,Microsoft Learn,https://www.youtube.com/watch?v=PG0eBWvzaHY,Intermediate,Free,1:15:57
+Videos and playlists,Identity and access management,Kerberos Authentication Explained | A deep dive,Video,Destination Certification,https://www.youtube.com/watch?v=5N242XcKAsM,Intermediate,Free,16:52
+Videos and playlists,Identity and access management,A Developer's Guide to SAML,Video,OktaDev,https://www.youtube.com/watch?v=l-6QSEqDJPo,Intermediate,Free,27:47
+Videos and playlists,Identity and access management,SailPoint IdentityIQ for Beginners | Complete Getting Started Guide | Introduction to SailPoint,Video,ScriptingWithEase,https://www.youtube.com/watch?v=vcfgLPXeB7c,Intermediate,Free,3:53:30
+Videos and playlists,Linux and scripting,Linux - NetworkChuck,Playlist,NetworkChuck,https://www.youtube.com/playlist?list=PLIhvC56v63IL2OjFvv_PI0B2yAXGfJLMI,Beginner,Free,21 videos
+Videos and playlists,Linux and scripting,Beginner Linux for Ethical Hackers,Playlist,The Cyber Mentors,https://www.youtube.com/playlist?list=PLLKT__MCUeiwfK18Io6kvwrrhqQyQnV5W,Beginner,Free,7 videos
+Videos and playlists,Linux and scripting,Intro to PowerShell Series,Playlist,The Cyber Mentors,https://www.youtube.com/playlist?list=PLLKT__MCUeiwO-4geoVpyyq_hI-cVEFBX,Beginner,Free,6 videos
+Videos and playlists,Linux and scripting,OverTheWire - Natas,Playlist,HackerSploit,https://www.youtube.com/playlist?list=PLBf0hzazHTGPJmubLbmVNqsDH2nRKIYbP,Beginner,Free,2 videos
+Videos and playlists,Linux and scripting,System Administration,Playlist,Learn Linux TV,https://www.youtube.com/playlist?list=PLb6_5TlmcSxE,Beginner,Free,82 videos
+Videos and playlists,Linux and scripting,Linux Security,Playlist,HackerSploit,https://www.youtube.com/playlist?list=PLBf0hzazHTGMG7fJvZoAAw-JE3WyMIOQv,Intermediate,Free,12 videos
+Videos and playlists,Linux and scripting,Linux Security,Playlist,Learn Linux TV,https://www.youtube.com/playlist?list=PLT98CRl2KxKHVD7tCyn8heKS-RJdnlbHg,Intermediate,Free,21 videos
+Videos and playlists,Linux and scripting,Linux for Hackers // EP 1 (FREE Linux course for beginners),Video,NetworkChuck,https://www.youtube.com/watch?v=VbEx7B_PTOE,Beginner,Free,11:33
+Videos and playlists,Linux and scripting,Linux for Hackers Tutorial (And Free Courses),Video,David Bombal,https://www.youtube.com/watch?v=YJUVNlmIO6E,Beginner,Free,1:11:50
+Videos and playlists,Linux and scripting,Linux Essentials for Ethical Hackers - Full InfoSec Course,Video,freeCodeCamp.org,https://www.youtube.com/watch?v=1hvVcEhcbLM,Beginner,Free,4:41:24
+Videos and playlists,Linux and scripting,Python for Hackers FULL Course | Bug Bounty & Ethical Hacking,Video,Ryan John,https://www.youtube.com/watch?v=XWuP5Yf5ILI,Beginner,Free,10:51:30
+Videos and playlists,Linux and scripting,Fundamentals of Python for Cybersecurity | Google Cybersecurity Certificate,Video,Grow with Google,https://www.youtube.com/watch?v=4pe1fn3Gus0,Beginner,Free,2:28:01
+Videos and playlists,Linux and scripting,Bash Scripting Tutorial for Beginners,Video,freeCodeCamp.org,https://www.youtube.com/watch?v=tK9Oc6AEnR4,Beginner,Free,47:57
+Videos and playlists,Linux and scripting,you need to learn BASH Scripting RIGHT NOW!! // EP 1,Video,NetworkChuck,https://www.youtube.com/watch?v=SPwyp2NG-bE,Beginner,Free,12:14
+Videos and playlists,Linux and scripting,The Complete Bash Scripting Course - Full Length Guide to learning the Bash Shell,Video,You Suck at Programming,https://www.youtube.com/watch?v=Sx9zG7wa4FA,Beginner,Free,7:21:54
+Videos and playlists,Malware and reverse engineering,How HACKERS Do Their Evil Deeds,Playlist,Low Level,https://www.youtube.com/playlist?list=PLc7W4b0WHTAWUjgX-q3067wbkPZQSDsn0,Beginner,Free,7 videos
+Videos and playlists,Malware and reverse engineering,Reverse Engineering for Beginners,Playlist,Marcus Hutchins,https://www.youtube.com/playlist?list=PLPsJIruML_ZivGWUd6bPkwDe-KFOIYg7p,Beginner,Free,3 videos
+Videos and playlists,Malware and reverse engineering,Malware,Playlist,John Hammond,https://www.youtube.com/playlist?list=PL1H1sBF1VAKWMn_3QPddayIypbbITTGZv,Intermediate,Free,45 videos
+Videos and playlists,Malware and reverse engineering,Introduction to Malware Analysis,Playlist,13Cubed,https://www.youtube.com/playlist?list=PLlv3b9B16ZafLdkYgJTR5jRQdY9CJJtTZ,Intermediate,Free,5 videos
+Videos and playlists,Malware and reverse engineering,Introduction to YARA,Playlist,OALabs,https://www.youtube.com/playlist?list=PLGf_j68jNtWHMvV1PNy7CWhgfTy1tCCXC,Intermediate,Free,4 videos
+Videos and playlists,Malware and reverse engineering,Binary Exploitation,Playlist,PwnFunction,https://www.youtube.com/playlist?list=PLI_rLWXMqpSkAYfar0HRA7lykydwmRY_2,Intermediate,Free,4 videos
+Videos and playlists,Malware and reverse engineering,Reverse Engineering Adventures,Playlist,Low Level,https://www.youtube.com/playlist?list=PLc7W4b0WHTAUonBygdM0Lh5iO2tgX64ew,Intermediate,Free,19 videos
+Videos and playlists,Malware and reverse engineering,Malicious Document Analysis,Playlist,LetsDefend,https://www.youtube.com/playlist?list=PLgLVwK69OPbweqTaaaawfFvznVlk86Zke,Intermediate,Free,5 videos
+Videos and playlists,Malware and reverse engineering,Building a Malware Analysis Lab,Playlist,LetsDefend,https://www.youtube.com/playlist?list=PLgLVwK69OPbxA37i0Hn1S_Tj-eWNj2JYu,Intermediate,Free,6 videos
+Videos and playlists,Malware and reverse engineering,Malware Analysis Tutorials,Playlist,Marcus Hutchins,https://www.youtube.com/playlist?list=PLPsJIruML_Zg_iLA2bfoAPCo5d2aEuuV8,Intermediate,Free,3 videos
+Videos and playlists,Malware and reverse engineering,Browser Exploitation,Playlist,LiveOverflow,https://www.youtube.com/playlist?list=PLhixgUqwRTjwufDsT1ntgOY9yjZgg5H_t,Advanced,Free,11 videos
+Videos and playlists,Malware and reverse engineering,Sudo Vulnerability Walkthrough,Playlist,LiveOverflow,https://www.youtube.com/playlist?list=PLhixgUqwRTjy0gMuT4C3bmjeZjuNQyqdx,Advanced,Free,18 videos
+Videos and playlists,Malware and reverse engineering,Intro to WinDbg HandsOn Workshop Series,Playlist,SANS Offensive Operations,https://www.youtube.com/playlist?list=PLdVJWiil7RxouUdOFDgNqQVALPUlg_fL2,Advanced,Free,5 videos
+Videos and playlists,Malware and reverse engineering,REvil (Sodinokibi) Reverse Engineering,Playlist,OALabs,https://www.youtube.com/playlist?list=PLGf_j68jNtWG_H85OLEBpvkMSsREubo7n,Advanced,Free,4 videos
+Videos and playlists,Malware and reverse engineering,An Introduction to Malware Analysis,Video,crow,https://www.youtube.com/watch?v=-cIxKeJp4xo,Beginner,Free,1:10:01
+Videos and playlists,Malware and reverse engineering,Ghidra quickstart & tutorial: Solving a simple crackme,Video,stacksmashing,https://www.youtube.com/watch?v=fTGTnrgjuGA,Beginner,Free,11:30
+Videos and playlists,Malware and reverse engineering,Intro to Ghidra Tutorial 2023 | Setup to Disassembly Window | Ghidra SRE,Video,AshleyPurringTech,https://www.youtube.com/watch?v=OWEZQMVLMPs,Beginner,Free,3:33:45
+Videos and playlists,Malware and reverse engineering,Reverse Engineering a C Program in Ghidra | Step-by-Step Binary Analysis for Beginners,Video,Stodachon,https://www.youtube.com/watch?v=y0lPvjmvNAs,Beginner,Free,19:06
+Videos and playlists,Malware and reverse engineering,Malware Analysis In 5+ Hours - Full Course - Learn Practical Malware Analysis!,Video,HuskyHacks,https://www.youtube.com/watch?v=qA0YcYMRWyI,Intermediate,Free,5:52:43
+Videos and playlists,Malware and reverse engineering,Malware Analysis & Threat Intel: UAC Bypasses,Video,John Hammond,https://www.youtube.com/watch?v=LKR8cdfKeGw,Intermediate,Free,33:00
+Videos and playlists,Malware and reverse engineering,GHIDRA for Reverse Engineering (PicoCTF 2022 #42 'bbbloat'),Video,John Hammond,https://www.youtube.com/watch?v=oTD_ki86c9I,Intermediate,Free,17:44
+Videos and playlists,Malware and reverse engineering,HackadayU: Reverse Engineering with Ghidra Class 1,Video,HACKADAY,https://www.youtube.com/watch?v=d4Pgi5XML8E,Intermediate,Free,1:05:06
+Videos and playlists,Malware and reverse engineering,Learn Malware Analysis with Ghidra and x64dbg (for free),Video,David Bombal,https://www.youtube.com/watch?v=f7Jv5gDjGsA,Intermediate,Free,43:26
+Videos and playlists,Malware and reverse engineering,Running a Buffer Overflow Attack - Computerphile,Video,Computerphile,https://www.youtube.com/watch?v=1S0aBV-Waeo,Intermediate,Free,17:30
+Videos and playlists,Malware and reverse engineering,write your first exploit (educational),Video,Low Level,https://www.youtube.com/watch?v=C630ttQlyhI,Intermediate,Free,9:40
+Videos and playlists,"Mobile, IoT and industrial",ICS Concepts,Playlist,SANS ICS Security,https://www.youtube.com/playlist?list=PLjoUWqjR7qXhGruLWvAewVkJ05Nh8z4O8,Beginner,Free,38 videos
+Videos and playlists,"Mobile, IoT and industrial",Mobile Security,Playlist,LiveOverflow,https://www.youtube.com/playlist?list=PLhixgUqwRTjxHFDl0OykeqZ-VvnClfDpT,Intermediate,Free,6 videos
+Videos and playlists,"Mobile, IoT and industrial",IoT & Hardware Hacking,Playlist,The Cyber Mentors,https://www.youtube.com/playlist?list=PLLKT__MCUeiwkKThKjPZYxyTwhtCHNBrS,Intermediate,Free,38 videos
+Videos and playlists,"Mobile, IoT and industrial",SANS ICS | Webcasts,Playlist,SANS ICS Security,https://www.youtube.com/playlist?list=PLjoUWqjR7qXj7r-WLzcpD4D-c61axdJpb,Intermediate,Free,45 videos
+Videos and playlists,"Mobile, IoT and industrial",DEF CON 34 - ICS Village,Playlist,DEFCONConference,https://www.youtube.com/playlist?list=PLOyrG_9qOZys,Intermediate,Free,13 videos
+Videos and playlists,"Mobile, IoT and industrial",Embedded & IoT hacking,Playlist,stacksmashing,https://www.youtube.com/playlist?list=PLniOzp3l9V80YBUmIEOG4HYxEbkixOB7T,Intermediate,Free,7 videos
+Videos and playlists,"Mobile, IoT and industrial",Hardware Security Research,Playlist,LiveOverflow,https://www.youtube.com/playlist?list=PLhixgUqwRTjyLgF4x-ZLVFL-CRTCrUo03,Advanced,Free,8 videos
+Videos and playlists,"Mobile, IoT and industrial",What Is OT Cybersecurity? A Complete Beginner's Guide to Industrial Security,Video,Techwem,https://www.youtube.com/watch?v=79zE7PLbR3k,Beginner,Free,12:35
+Videos and playlists,"Mobile, IoT and industrial",Getting Started in ICS/OT Cyber Security - 20+ Hours - Part 1 (Course Introduction),Video,Mike Holcomb,https://www.youtube.com/watch?v=CCIrntyqe64,Beginner,Free,57:00
+Videos and playlists,"Mobile, IoT and industrial",Three Ways to Hack Mobile Apps,Video,John Hammond,https://www.youtube.com/watch?v=QwwLSyRzNwo,Intermediate,Free,43:41
+Videos and playlists,"Mobile, IoT and industrial",The Stuxnet Story: What REALLY happened at Natanz,Video,OTbase: The OT asset inventory of record,https://www.youtube.com/watch?v=Joc0iTX9dyQ,Intermediate,Free,37:38
+Videos and playlists,"Mobile, IoT and industrial",Langner's Stuxnet Deep Dive,Video,S4 Events,https://www.youtube.com/watch?v=zBjmm48zwQU,Advanced,Free,1:03:38
+Videos and playlists,Networking,Networking for Ethical Hackers,Playlist,The Cyber Mentors,https://www.youtube.com/playlist?list=PLLKT__MCUeiyUKmYaakznsZeU4lZYwt_j,Beginner,Free,5 videos
+Videos and playlists,Networking,10 Ideas to understand Subnetting,Playlist,Practical Networking,https://www.youtube.com/playlist?list=PLS7aWZoQp0Vs,Beginner,Free,10 videos
+Videos and playlists,Networking,Computer Networking Full Course - OSI Model Deep Dive with Real Life Examples,Video,Kunal Kushwaha,https://www.youtube.com/watch?v=IPvYjXCsTg8,Beginner,Free,4:06:56
+Videos and playlists,Networking,Computer Networking Fundamentals Course,Video,freeCodeCamp.org,https://www.youtube.com/watch?v=fQbBPa0ADvs,Beginner,Free,12:18:40
+Videos and playlists,Networking,Computer Networking Course - Network Engineering [CompTIA Network+ Exam Prep],Video,freeCodeCamp.org,https://www.youtube.com/watch?v=qiQR5rTSshw,Beginner,Free,9:24:49
+Videos and playlists,Networking,Wireshark Tutorial for Beginners | Network Scanning Made Easy,Video,Anson Alexander,https://www.youtube.com/watch?v=qTaOZrDnMzQ,Beginner,Free,20:12
+Videos and playlists,Networking,Mastering Wireshark: The Complete Tutorial!,Video,Hacker Joe,https://www.youtube.com/watch?v=a_4MjV_-7Sw,Beginner,Free,54:30
+Videos and playlists,Networking,Learn Wireshark! Tutorial for BEGINNERS,Video,Chris Greer,https://www.youtube.com/watch?v=OU-A2EmVrKQ,Beginner,Free,16:14
+Videos and playlists,Networking,Subnet Mask - Explained,Video,PowerCert Animated Videos,https://www.youtube.com/watch?v=s_Ntt6eTn94,Beginner,Free,17:55
+Videos and playlists,Networking,Professor Messer - Seven Second Subnetting,Video,Professor Messer,https://www.youtube.com/watch?v=ZxAwQB8TZsM,Beginner,Free,20:52
+Videos and playlists,OSINT,Hacker Skills // OSINT (Information Gathering),Playlist,NetworkChuck,https://www.youtube.com/playlist?list=PLIhvC56v63IJ9SYBtdDsNnORfTNFCXR8_,Beginner,Free,7 videos
+Videos and playlists,OSINT,OSINT How Tos,Playlist,OSINT Dojo,https://www.youtube.com/playlist?list=PLtoC6Cd29__X_EG3FEwWP1UEYD0hvGiJ6,Beginner,Free,47 videos
+Videos and playlists,OSINT,OSINT Geolocation,Playlist,OSINT Dojo,https://www.youtube.com/playlist?list=PLtoC6Cd29__VS01w1pzjqmhGMh_LECsi7,Beginner,Free,11 videos
+Videos and playlists,OSINT,Username OSINT,Playlist,OSINT Dojo,https://www.youtube.com/playlist?list=PLtoC6Cd29__WUxFLzSsIyQ8vPYcFlyU1J,Beginner,Free,7 videos
+Videos and playlists,OSINT,OSINT Collection,Playlist,OSINT Dojo,https://www.youtube.com/playlist?list=PLtoC6Cd29__WTy9dmx8iTpo7a4VXlwbfL,Beginner,Free,11 videos
+Videos and playlists,OSINT,DEF CON 34 - Recon Village,Playlist,DEFCONConference,https://www.youtube.com/playlist?list=PLbapdIkbjXVI,Intermediate,Free,14 videos
+Videos and playlists,OSINT,Dark Web OSINT,Playlist,OSINT Dojo,https://www.youtube.com/playlist?list=PLtoC6Cd29__Xx7nLqnCaTpp7TSm7sprn4,Intermediate,Free,10 videos
+Videos and playlists,OSINT,Open-Source Intelligence (OSINT) in 5 Hours - Full Course - Learn OSINT!,Video,The Cyber Mentors,https://www.youtube.com/watch?v=qwA6MmbeGNo,Beginner,Free,4:29:56
+Videos and playlists,OSINT,The Complete Open Source Intelligence (OSINT) Training Course,Video,Irfan Shakeel,https://www.youtube.com/watch?v=opLD4zFB5z0,Beginner,Free,2:25:34
+Videos and playlists,OSINT,OSINT tools to track you down. You cannot hide (these tools are wild),Video,David Bombal,https://www.youtube.com/watch?v=zing6e1DtXE,Beginner,Free,1:07:55
+Videos and playlists,OSINT,Ryan MacDougall - OSINT in the Real World - DEF CON 27 Social Engineering Village,Video,DEFCONConference,https://www.youtube.com/watch?v=DSEGmdzs9Kg,Intermediate,Free,29:21
+Videos and playlists,Penetration testing,Learn Ethical Hacking (CEH Journey),Playlist,NetworkChuck,https://www.youtube.com/playlist?list=PLIhvC56v63IIJZRa3lzK6IeBQOH_VFjUQ,Beginner,Free,10 videos
+Videos and playlists,Penetration testing,Zero to Hero: A Practical Network Penetration Testing Course,Playlist,The Cyber Mentors,https://www.youtube.com/playlist?list=PLLKT__MCUeiwBa7d7F_vN1GUwz_2TmVQj,Beginner,Free,11 videos
+Videos and playlists,Penetration testing,Full-Length Hacking Courses,Playlist,The Cyber Mentors,https://www.youtube.com/playlist?list=PLLKT__MCUeixqHJ1TRqrHsEd6_EdEvo47,Beginner,Free,22 videos
+Videos and playlists,Penetration testing,Pentesting for n00bs,Playlist,The Cyber Mentors,https://www.youtube.com/playlist?list=PLLKT__MCUeiyxF54dBIkzEXT7h8NgqQUB,Beginner,Free,11 videos
+Videos and playlists,Penetration testing,Passwords and Password Cracking,Playlist,The Cyber Mentors,https://www.youtube.com/playlist?list=PLLKT__MCUeiy3ntZ1dbiOJ7TDhmjF0f16,Beginner,Free,13 videos
+Videos and playlists,Penetration testing,Penetration Testing Bootcamp,Playlist,HackerSploit,https://www.youtube.com/playlist?list=PLBf0hzazHTGOepimcP15eS6Y-aR4m6ql3,Beginner,Free,106 videos
+Videos and playlists,Penetration testing,How To Setup A Pentesting Lab,Playlist,HackerSploit,https://www.youtube.com/playlist?list=PLBf0hzazHTGP_RxLWtdDB1kttyDuJOYWA,Beginner,Free,7 videos
+Videos and playlists,Penetration testing,Ethical Hacking,Playlist,freeCodeCamp.org,https://www.youtube.com/playlist?list=PLWKjhJtqVAbnklGh3FNRLECx_2D_vK3mu,Beginner,Free,7 videos
+Videos and playlists,Penetration testing,Social Engineering,Playlist,zSecurity,https://www.youtube.com/playlist?list=PLiYa0cuKkwo44iMNfCUw5T5GnstdPazXP,Beginner,Free,5 videos
+Videos and playlists,Penetration testing,Active Directory,Playlist,John Hammond,https://www.youtube.com/playlist?list=PL1H1sBF1VAKVoU6Q2u7BBGPsnkn-rajlp,Intermediate,Free,12 videos
+Videos and playlists,Penetration testing,Techniques,Playlist,IppSec,https://www.youtube.com/playlist?list=PLidcsTyj9JXJrgTzRYdwnUhUThb9bL9py,Intermediate,Free,29 videos
+Videos and playlists,Penetration testing,Windows Privilege Escalation,Playlist,HackerSploit,https://www.youtube.com/playlist?list=PLBf0hzazHTGMBgq3RXdGDNJjw9iEz-lKz,Intermediate,Free,17 videos
+Videos and playlists,Penetration testing,Linux Exploitation,Playlist,HackerSploit,https://www.youtube.com/playlist?list=PLBf0hzazHTGO6Alxf5oduMaUG4W7hbI9a,Intermediate,Free,24 videos
+Videos and playlists,Penetration testing,Active Directory Penetration Testing,Playlist,HackerSploit,https://www.youtube.com/playlist?list=PLBf0hzazHTGPTPemna-KfS9zEx5TL6MGg,Intermediate,Free,6 videos
+Videos and playlists,Penetration testing,Adversary Emulation: Think Like an Adversary,Playlist,HackerSploit,https://www.youtube.com/playlist?list=PLBf0hzazHTGMCSR4almXWWQ4ow7vkJLoT,Advanced,Free,12 videos
+Videos and playlists,Penetration testing,Ethical Hacking in 12 Hours - Full Course - Learn to Hack!,Video,The Cyber Mentors,https://www.youtube.com/watch?v=fNzpcB7ODxQ,Beginner,Free,12:16:54
+Videos and playlists,Penetration testing,Hands-On Cybersecurity and Ethical Hacking – Full Course,Video,freeCodeCamp.org,https://www.youtube.com/watch?v=ug8W0sFiVJo,Beginner,Free,3:35:45
+Videos and playlists,Penetration testing,Nmap Tutorial to find Network Vulnerabilities,Video,NetworkChuck,https://www.youtube.com/watch?v=4t4kBkMsDbQ,Beginner,Free,17:09
+Videos and playlists,Penetration testing,NMAP Full Guide (You will never ask about NMAP again) #hackers #scanning #nmap,Video,Hacker Joe,https://www.youtube.com/watch?v=JHAMj2vN2oU,Beginner,Free,1:23:59
+Videos and playlists,Penetration testing,Nmap Full Course for Beginners to Advanced | Ethical Hacking & Enumeration,Video,whitesec cyber security,https://www.youtube.com/watch?v=f6gwr333RZM,Beginner,Free,7:25:59
+Videos and playlists,Penetration testing,How to crack passwords with hashcat | Hashcat tutorial,Video,InfoSec Pat,https://www.youtube.com/watch?v=W6SIU-ggTDI,Beginner,Free,7:52
+Videos and playlists,Penetration testing,How to use Hashcat on Windows 10,Video,DC CyberSec,https://www.youtube.com/watch?v=rRUiRz_znLQ,Beginner,Free,8:26
+Videos and playlists,Penetration testing,Cracking WiFi WPA2 Handshakes (And does it work with WPA3?),Video,David Bombal,https://www.youtube.com/watch?v=X49lIPHcurE,Beginner,Free,19:35
+Videos and playlists,Penetration testing,3 Levels of WiFi Hacking,Video,NetworkChuck,https://www.youtube.com/watch?v=dZwbb42pdtg,Beginner,Free,22:12
+Videos and playlists,Penetration testing,Learn Active Directory Kerberoasting,Video,John Hammond,https://www.youtube.com/watch?v=tRCvagjqx3c,Intermediate,Free,22:05
+Videos and playlists,Penetration testing,How to Hack Active Directory with ASREP Roasting,Video,John Hammond,https://www.youtube.com/watch?v=wA9w8t1fRWo,Intermediate,Free,10:28
+Videos and playlists,Penetration testing,Hacking Windows Active Directory in 10 minutes,Video,David Bombal,https://www.youtube.com/watch?v=eFiHaEgXRlc,Intermediate,Free,25:29
+Videos and playlists,Penetration testing,Linux Privilege Escalation for Beginners,Video,The Cyber Mentors,https://www.youtube.com/watch?v=ZTnwg3qCdVM,Intermediate,Free,2:53:12
+Videos and playlists,Penetration testing,Linux Privilege Escalation – Full Course (8+ Hours),Video,hexdump,https://www.youtube.com/watch?v=5Un3ffzokJQ,Intermediate,Free,8:51:03
+Videos and playlists,Penetration testing,Using NMAP Like a Red Team Operator (OPSEC Matters!),Video,Daniel Lowrie,https://www.youtube.com/watch?v=k4lv19KY2GI,Advanced,Free,35:29
+Videos and playlists,Penetration testing,"DEF CON 33 - How NOT to Perform Covert Entry Assessments - Brent White, Tim Roberts",Video,DEFCONConference,https://www.youtube.com/watch?v=DNP_fHTMy84,Advanced,Free,55:52
+Videos and playlists,Secure coding and DevSecOps,Docker Tutorials - NetworkChuck,Playlist,NetworkChuck,https://www.youtube.com/playlist?list=PLIhvC56v63IJlnU4k60d0oFIrsbXEivQo,Beginner,Free,7 videos
+Videos and playlists,Secure coding and DevSecOps,AppSec Tips,Playlist,The Cyber Mentors,https://www.youtube.com/playlist?list=PLLKT__MCUeiwmTavnAIoSfidViJsTM95J,Beginner,Free,20 videos
+Videos and playlists,Secure coding and DevSecOps,DevOps Courses,Playlist,freeCodeCamp.org,https://www.youtube.com/playlist?list=PLWKjhJtqVAbkzvvpY12KkfiIGso9A_Ixs,Beginner,Free,18 videos
+Videos and playlists,Secure coding and DevSecOps,Docker,Playlist,HackerSploit,https://www.youtube.com/playlist?list=PLBf0hzazHTGNv0-GVWZoveC49pIDHEHbn,Intermediate,Free,6 videos
+Videos and playlists,Secure coding and DevSecOps,Secure DevOps,Playlist,SANS Cloud Security,https://www.youtube.com/playlist?list=PLsfnCRA9QVnSezZyTRACgpasJUwfp7Ypb,Intermediate,Free,25 videos
+Videos and playlists,Secure coding and DevSecOps,OWASP Global AppSec Vienna 2026,Playlist,OWASP Foundation,https://www.youtube.com/playlist?list=PLf9hqzPirJnk,Intermediate,Free,76 videos
+Videos and playlists,Secure coding and DevSecOps,STRIDE Threat Modeling for Beginners - In 20 Minutes,Video,Netsec Explained,https://www.youtube.com/watch?v=rEnJYNkUde0,Beginner,Free,21:49
+Videos and playlists,Secure coding and DevSecOps,DevSecOps Course for Beginners – API Security,Video,freeCodeCamp.org,https://www.youtube.com/watch?v=JfiWi8RjN-8,Beginner,Free,2:02:47
+Videos and playlists,Secure coding and DevSecOps,What is DevSecOps? DevSecOps explained in 8 Mins,Video,TechWorld with Nana,https://www.youtube.com/watch?v=nrhxNNH5lt0,Beginner,Free,8:20
+Videos and playlists,Secure coding and DevSecOps,Web App Vulnerabilities - DevSecOps Course for Beginners,Video,freeCodeCamp.org,https://www.youtube.com/watch?v=F5KJVuii0Yw,Beginner,Free,1:28:49
+Videos and playlists,Secure coding and DevSecOps,DevSecOps Tutorial for Beginners | CI Pipeline with GitHub Actions and Docker Scout,Video,TechWorld with Nana,https://www.youtube.com/watch?v=gLJdrXPn0ns,Beginner,Free,1:20:00
+Videos and playlists,Secure coding and DevSecOps,Kubernetes Crash Course: Learn the Basics and Build a Microservice Application,Video,KodeKloud,https://www.youtube.com/watch?v=XuSQU5Grv1g,Beginner,Free,2:10:00
+Videos and playlists,Secure coding and DevSecOps,API Security Fundamentals – Course for Beginners,Video,freeCodeCamp.org,https://www.youtube.com/watch?v=R-4_DbV1Su4,Beginner,Free,1:49:04
+Videos and playlists,Secure coding and DevSecOps,OWASP API Security Top 10 Course – Secure Your Web Apps,Video,freeCodeCamp.org,https://www.youtube.com/watch?v=YYe0FdfdgDU,Beginner,Free,1:27:01
+Videos and playlists,Secure coding and DevSecOps,Cybersecurity for Back End Developers – Full Course,Video,freeCodeCamp.org,https://www.youtube.com/watch?v=aFfeYlz90vw,Beginner,Free,5:11:10
+Videos and playlists,Secure coding and DevSecOps,A brief introduction to Git for beginners | GitHub,Video,GitHub,https://www.youtube.com/watch?v=r8jQ9hVA2qs,Beginner,Free,9:08
+Videos and playlists,Secure coding and DevSecOps,Getting started with GitHub security | GitHub for Beginners,Video,GitHub,https://www.youtube.com/watch?v=zhxXaFzzJYA,Beginner,Free,5:02
+Videos and playlists,Secure coding and DevSecOps,Git and GitHub Tutorial for Beginners,Video,Kevin Stratvert,https://www.youtube.com/watch?v=tRZGeaHPoaw,Beginner,Free,46:19
+Videos and playlists,Secure coding and DevSecOps,Threat Modeling Explained| How to implement threat modeling| Pros and Cons of Threat Modeling Method,Video,CyberPlatter,https://www.youtube.com/watch?v=iMirQcUtFJI,Intermediate,Free,1:15:22
+Videos and playlists,Secure coding and DevSecOps,Kubernetes Security Best Practices you need to know | THE Guide for securing your K8s cluster!,Video,TechWorld with Nana,https://www.youtube.com/watch?v=oBf5lrmquYI,Intermediate,Free,29:41
+Videos and playlists,Secure coding and DevSecOps,"1. Introduction, Threat Models",Video,MIT OpenCourseWare,https://www.youtube.com/watch?v=GqmQg-cszw4,Advanced,Free,1:17:13
+Videos and playlists,SOC and blue team,Blue Teaming,Playlist,The Cyber Mentors,https://www.youtube.com/playlist?list=PLLKT__MCUeiwypNpW59QNIAyH5GnSSQ17,Beginner,Free,50 videos
+Videos and playlists,SOC and blue team,Blue Team,Playlist,HackerSploit,https://www.youtube.com/playlist?list=PLBf0hzazHTGNcIS_dHjM2NgNUFMW1EZFx,Beginner,Free,19 videos
+Videos and playlists,SOC and blue team,30-Day MYDFIR SOC Analyst Challenge,Playlist,MyDFIR,https://www.youtube.com/playlist?list=PLG6KGSNK4PuBb0OjyDIdACZnb8AoNBeq6,Beginner,Free,32 videos
+Videos and playlists,SOC and blue team,MyDFIR KQL Series,Playlist,MyDFIR,https://www.youtube.com/playlist?list=PLG6KGSNK4PuA432KettY4vtZnqRl3AxWt,Beginner,Free,11 videos
+Videos and playlists,SOC and blue team,Wazuh SOC Analyst Challenge,Playlist,MyDFIR,https://www.youtube.com/playlist?list=PLHmErnFy_2zk,Beginner,Free,9 videos
+Videos and playlists,SOC and blue team,Cybersecurity SOC Analyst Hands-On Labs,Playlist,MyDFIR,https://www.youtube.com/playlist?list=PLG6KGSNK4PuDdqYkOuIlAoNmwtLg5wyYJ,Beginner,Free,43 videos
+Videos and playlists,SOC and blue team,Cybersecurity Analyst Projects,Playlist,MyDFIR,https://www.youtube.com/playlist?list=PLG6KGSNK4PuBWmX9NykU0wnWamjxdKhDJ,Beginner,Free,71 videos
+Videos and playlists,SOC and blue team,THE HOME SOC (Cybersecurity Homelab),Playlist,CYBERWOX,https://www.youtube.com/playlist?list=PLDqMNdDvMsRlkFCnjYo8VqU5gYpvp5P9-,Beginner,Free,10 videos
+Videos and playlists,SOC and blue team,Splunk Enterprise Security Features - SIEM in Seconds - SIEM in Seconds,Playlist,Splunk,https://www.youtube.com/playlist?list=PLxkFdMSHYh3THHKq1pFp_FkQsNqjqTIAW,Beginner,Free,16 videos
+Videos and playlists,SOC and blue team,Cyber Security Analyst (Blue Team),Playlist,UnixGuy | Cyber Security,https://www.youtube.com/playlist?list=PLdI5VHN89i7WQGL2JJP76WJt1qvML00QP,Beginner,Free,10 videos
+Videos and playlists,SOC and blue team,Blue/Purple Team,Playlist,IppSec,https://www.youtube.com/playlist?list=PLidcsTyj9JXJ8TgmjfMo5Dlt___FN1XAn,Intermediate,Free,12 videos
+Videos and playlists,SOC and blue team,BHIS Webcasts 2026,Playlist,Black Hills Information Security,https://www.youtube.com/playlist?list=PLqz80p7f6dFtigzyjN3TTjNVV4AaZxstY,Intermediate,Free,24 videos
+Videos and playlists,SOC and blue team,Atomic Spotlight With Carrie Roberts,Playlist,Black Hills Information Security,https://www.youtube.com/playlist?list=PLqz80p7f6dFuD_doDb9_791cRE_4QoWMy,Intermediate,Free,18 videos
+Videos and playlists,SOC and blue team,Ransomware & Data Extortion,Playlist,SANS Digital Forensics and Incident Response,https://www.youtube.com/playlist?list=PLfouvuAjspTpCjdHoY373BfX3DTH-VEz5,Intermediate,Free,10 videos
+Videos and playlists,SOC and blue team,SecOps Tutorials & Investigations,Playlist,CYBERWOX,https://www.youtube.com/playlist?list=PLDqMNdDvMsRnxDcvhn6axOZ-8vP6LLkWo,Intermediate,Free,19 videos
+Videos and playlists,SOC and blue team,Splunk Threat Research,Playlist,Splunk,https://www.youtube.com/playlist?list=PLxkFdMSHYh3T2VJ3mh4eUCdGLUwsEGnxc,Intermediate,Free,12 videos
+Videos and playlists,SOC and blue team,Malware Traffic Analysis with Wireshark,Playlist,LetsDefend,https://www.youtube.com/playlist?list=PLgLVwK69OPbyjchDxaEJ2lGblLttTZitD,Intermediate,Free,4 videos
+Videos and playlists,SOC and blue team,Security Operations (SOC) 101 Course - 10+ Hours of Content!,Video,The Cyber Mentors,https://www.youtube.com/watch?v=56NDgBOSpUg,Beginner,Free,11:51:18
+Videos and playlists,SOC and blue team,Full SOC Analyst Course for Beginners (Everything You Need to Get Hired),Video,MyFirstHack | Sarvesh Murali,https://www.youtube.com/watch?v=NavTtIPiRR0,Beginner,Free,1:00:01
+Videos and playlists,SOC and blue team,Cybersecurity SOC Analyst: Hands-On Training (10 Sites),Video,MyDFIR,https://www.youtube.com/watch?v=G5sCK6IU3nU,Beginner,Free,7:14
+Videos and playlists,SOC and blue team,Splunk Tutorial for Beginners (Cyber Security Tools),Video,Jon Good,https://www.youtube.com/watch?v=3CiRs6WaWaU,Beginner,Free,12:22
+Videos and playlists,SOC and blue team,Splunk in 60 Minutes | Splunk Tutorial For Beginners | Splunk Training | Splunk Tutorial | Edureka,Video,edureka!,https://www.youtube.com/watch?v=6lX4DOd1T-s,Beginner,Free,54:06
+Videos and playlists,SOC and blue team,You need to learn Splunk in 2026,Video,David Bombal,https://www.youtube.com/watch?v=-SXddlIZkUs,Beginner,Free,35:08
+Videos and playlists,SOC and blue team,KQL For Beginners | Kusto Query Language (Cybersecurity 2026),Video,Josh Madakor,https://www.youtube.com/watch?v=L1Av7vlrhkU,Beginner,Free,1:57:28
+Videos and playlists,SOC and blue team,Kusto Query Language (KQL) Overview,Video,John Savill's Technical Training,https://www.youtube.com/watch?v=Pl8n6GaWEo0,Beginner,Free,1:03:38
+Videos and playlists,SOC and blue team,Secure your HomeLab for FREE // Wazuh,Video,Christian Lempa,https://www.youtube.com/watch?v=RjvKn0Q3rgg,Beginner,Free,33:59
+Videos and playlists,SOC and blue team,you need this FREE CyberSecurity tool,Video,NetworkChuck,https://www.youtube.com/watch?v=3CaG2GI1kn0,Beginner,Free,32:06
+Videos and playlists,SOC and blue team,Wazuh Crash Course | 2 Hour+ Free Course(Must for Security Analyst),Video,Rajneesh Gupta,https://www.youtube.com/watch?v=fvMus-Tc83E,Beginner,Free,2:05:31
+Videos and playlists,SOC and blue team,CertMike Explains Incident Response Process,Video,Mike Chapple,https://www.youtube.com/watch?v=-uwENcQzXj8,Beginner,Free,11:54
+Videos and playlists,SOC and blue team,SOC 101: Real-time Incident Response Walkthrough,Video,Exabeam,https://www.youtube.com/watch?v=2BOOl8_nwjQ,Beginner,Free,12:30
+Videos and playlists,SOC and blue team,Cybersecurity SOC Analyst Lab - Email Analysis (Phishing),Video,MyDFIR,https://www.youtube.com/watch?v=k7HeshxhwPk,Beginner,Free,25:33
+Videos and playlists,SOC and blue team,I Got Phished by a Real Hacker | Here's What I Found,Video,The Social Dork | Cyber Security,https://www.youtube.com/watch?v=hv9vDrtdQHM,Beginner,Free,16:02
+Videos and playlists,SOC and blue team,"Cyber Home Lab from ZERO and Catch Attackers! Free, Easy, and REAL (Microsoft Sentinel 2025)",Video,Josh Madakor,https://www.youtube.com/watch?v=g5JL2RIbThM,Beginner,Free,1:02:40
+Videos and playlists,SOC and blue team,Email Header Analysis and Forensic Investigation,Video,13Cubed,https://www.youtube.com/watch?v=nK5QpGSBR8c,Intermediate,Free,22:59
+Videos and playlists,Stories and documentaries,Black Hat USA 2026,Playlist,Black Hat,https://www.youtube.com/playlist?list=PLH15HpR5qRsV2HXnhRJWcAmWoVW2dupVC,Advanced,Free,130 videos
+Videos and playlists,Stories and documentaries,Black Hat Europe 2025,Playlist,Black Hat,https://www.youtube.com/playlist?list=PLH15HpR5qRsWwc5RANR9knvWpotKVXPWm,Advanced,Free,53 videos
+Videos and playlists,Stories and documentaries,Dark Web,Playlist,John Hammond,https://www.youtube.com/playlist?list=PL1H1sBF1VAKU8aP5FC-makTTBknb1EWYC,All levels,Free,21 videos
+Videos and playlists,Stories and documentaries,World's Deadliest Computer Virus: WannaCry,Video,Cybernews,https://www.youtube.com/watch?v=_OmpRDWRT9U,All levels,Free,27:17
+Videos and playlists,Stories and documentaries,The Most Destructive Hack Ever Used: NotPetya,Video,Cybernews,https://www.youtube.com/watch?v=3-MSlNVqzYY,All levels,Free,30:14
+Videos and playlists,Stories and documentaries,"Cyberattacks, data encryption, extortion - How cybercriminals operate | DW Documentary",Video,DW Documentary,https://www.youtube.com/watch?v=sOicR2enFsY,All levels,Free,28:26
+Videos and playlists,Stories and documentaries,The Most Sophisticated Malware Ever Made (That We Know Of)🎙Darknet Diaries Ep. 29: Stuxnet,Video,Jack Rhysider,https://www.youtube.com/watch?v=9DCwyuH29SI,All levels,Free,41:07
+Videos and playlists,Stories and documentaries,The Only People Russia's Most Notorious Hackers Were Afraid to Cross ☠ Darknet Diaries Ep. 180 Conti,Video,Jack Rhysider,https://www.youtube.com/watch?v=u9GHwrdv6_Q,All levels,Free,59:18
+Videos and playlists,Stories and documentaries,How They Hacked the Prime Minister From 1 Instagram Post🎙Darknet Diaries Ep. 84: Jet-setters,Video,Jack Rhysider,https://www.youtube.com/watch?v=ko2duHwO280,All levels,Free,1:12:21
+Videos and playlists,Stories and documentaries,"DEFCON 19: Steal Everything, Kill Everyone, Cause Total Financial Ruin! (w speaker)",Video,Christiaan008,https://www.youtube.com/watch?v=JsVtHqICeKE,All levels,Free,40:47
+Videos and playlists,Threat intelligence,How to Use MITRE ATT&CK Framework Detailed Approach 2022,Video,Prabh Nair,https://www.youtube.com/watch?v=huPMWB-gCsY,Beginner,Free,30:21
+Videos and playlists,Threat intelligence,How MITRE ATT&CK works,Video,The Intel Lab,https://www.youtube.com/watch?v=WmQPtk3Ybxs,Beginner,Free,4:28
+Videos and playlists,Threat intelligence,What is MITRE ATT&CK | How can use MITRE ATT&CK Framework | Cyber Kill-Chain | Rajneesh Gupta,Video,Rajneesh Gupta,https://www.youtube.com/watch?v=2pyu5h1jwPk,Beginner,Free,8:56
+Videos and playlists,Web security,Web Application Pentesting,Playlist,The Cyber Mentors,https://www.youtube.com/playlist?list=PLLKT__MCUeixCoi2jtP2Jj8nZzM4MOzBL,Beginner,Free,30 videos
+Videos and playlists,Web security,Web Application Vulnerabilities Explained,Playlist,NahamSec,https://www.youtube.com/playlist?list=PLKAaMVNxvLmBtguL9K62x6vEQJDe5r50G,Beginner,Free,6 videos
+Videos and playlists,Web security,Burp Suite Videos,Playlist,InsiderPhD,https://www.youtube.com/playlist?list=PLbyncTkpno5FwsKpcaiXBvmG2r75RLGo3,Beginner,Free,4 videos
+Videos and playlists,Web security,Web Security,Playlist,PwnFunction,https://www.youtube.com/playlist?list=PLI_rLWXMqpSl_TqX9bbisW-d7tDqcVvOJ,Beginner,Free,11 videos
+Videos and playlists,Web security,Web Security and Bug Bounty,Playlist,zSecurity,https://www.youtube.com/playlist?list=PLiYa0cuKkwo5N723E3qmghvOfiwHhEiJf,Beginner,Free,13 videos
+Videos and playlists,Web security,The History of XSS,Playlist,LiveOverflow,https://www.youtube.com/playlist?list=PLhixgUqwRTjyakFK7puB3fHVfXMinqMSi,Intermediate,Free,4 videos
+Videos and playlists,Web security,Everything API Hacking,Playlist,InsiderPhD,https://www.youtube.com/playlist?list=PLbyncTkpno5HqX1h2MnV6Qt4wvTb8Mpol,Intermediate,Free,18 videos
+Videos and playlists,Web security,Master Burp Suite Like A Pro In Just 1 Hour,Video,Netsec Explained,https://www.youtube.com/watch?v=QiNLNDSLuJY,Beginner,Free,51:29
+Videos and playlists,Web security,Burpsuite Basics (FREE Community Edition),Video,John Hammond,https://www.youtube.com/watch?v=G3hpAeoZ4ek,Beginner,Free,28:01
+Videos and playlists,Web security,What is SQL injection? - Web Security Academy,Video,PortSwigger,https://www.youtube.com/watch?v=wX6tszfgYp4,Beginner,Free,10:21
+Videos and playlists,Web security,SQL Injection - Lab #1 SQL injection vulnerability in WHERE clause allowing retrieval of hidden data,Video,Rana Khalil,https://www.youtube.com/watch?v=X1X1UdaC_90,Beginner,Free,7:05
+Videos and playlists,Web security,OWASP Top 10 2025: Your complete guide to securing your applications,Video,Aikido Security,https://www.youtube.com/watch?v=Jzr0Jdnq_EI,Beginner,Free,24:36
+Videos and playlists,Web security,OWASP Top 10 Web Application Security Risks,Video,Telusko,https://www.youtube.com/watch?v=wUaeKEl1RCw,Beginner,Free,14:58
+Videos and playlists,Web security,Cross-Site Scripting (XSS) Explained,Video,PwnFunction,https://www.youtube.com/watch?v=EoaDgUgS6QA,Beginner,Free,11:27
+Videos and playlists,Web security,Cross-Site Scripting: A 25-Year Threat That Is Still Going Strong,Video,IBM Technology,https://www.youtube.com/watch?v=z4LhLJnmoZ0,Beginner,Free,9:33
+Videos and playlists,Web security,SQL Injection Hacking Tutorial (Beginner to Advanced),Video,David Bombal,https://www.youtube.com/watch?v=yusJWttsD5o,Beginner,Free,1:01:05
+Videos and playlists,Web security,SQL Injection | Complete Guide,Video,Rana Khalil,https://www.youtube.com/watch?v=1nJgupaUPEQ,Intermediate,Free,1:11:53
+Labs and CTFs,General,Hack The Box,,,https://www.hackthebox.com,Intermediate,Free and paid,Machines and challenges to attack legally
+Labs and CTFs,General,picoCTF (now CyLab Security Academy),,,https://picoctf.org,Beginner,Free,Free beginner platform from Carnegie Mellon University
+Labs and CTFs,General,OverTheWire,,,https://overthewire.org/wargames/,All levels,Free,Wargames from beginner to advanced
+Labs and CTFs,General,VulnHub,,,https://www.vulnhub.com,Intermediate,Free,Vulnerable virtual machines to download
+Labs and CTFs,General,Root Me,,,https://www.root-me.org,All levels,Free and paid,Hundreds of challenges in many categories
+Labs and CTFs,General,CTFtime,,,https://ctftime.org,All levels,Free,"Calendar, rankings and writeups for CTFs worldwide"
+Labs and CTFs,General,CTFlearn,,,https://ctflearn.com,Beginner,Free,Community made CTF challenges
+Labs and CTFs,General,Hacker101 CTF,,,https://ctf.hacker101.com,Beginner,Free,Web challenges from HackerOne
+Labs and CTFs,General,HackThisSite,,,https://www.hackthissite.org,Beginner,Free,Long running site for legal practice
+Labs and CTFs,General,UnderTheWire,,,https://underthewire.tech,Beginner,Free,PowerShell wargames
+Labs and CTFs,General,CryptoHack,,,https://cryptohack.org,Intermediate,Free,Learn cryptography through challenges
+Labs and CTFs,General,Exploit Education,,,https://exploit.education,Advanced,Free,Virtual machines for learning exploitation
+Labs and CTFs,General,pwnable.kr,,,https://pwnable.kr,Advanced,Free,Binary exploitation challenges
+Labs and CTFs,General,Crackmes,,,https://crackmes.one,Intermediate,Free,Reverse engineering practice files
+Labs and CTFs,General,PentesterLab,,,https://pentesterlab.com,Intermediate,Free and paid,Web security exercises and badges
+Labs and CTFs,General,OffSec Proving Grounds,,,https://www.offsec.com/products/proving-grounds/,Intermediate,Paid,Practice machines from the makers of OSCP
+Labs and CTFs,General,Vulhub,,,https://github.com/vulhub/vulhub,Intermediate,Free,Ready made vulnerable Docker environments
+Labs and CTFs,General,Spot the Bug,,,https://thespaceio.github.io/spot-the-bug/,All levels,Free,Your own timed secure coding game with 150 challenges
+Labs and CTFs,General,cryptopals challenges,,,https://cryptopals.com,Advanced,Free,Learn cryptography by breaking it
+Labs and CTFs,AI security,Lakera Agent Breaker (formerly Gandalf),,,https://play.lakera.ai/agent-breaker,Beginner,Free,Game about breaking AI agents with prompts
+Labs and CTFs,Cloud security,flAWS,,,http://flaws.cloud,Beginner,Free,Learn AWS mistakes through a challenge
+Labs and CTFs,Cloud security,flAWS 2,,,http://flaws2.cloud,Intermediate,Free,Attacker and defender paths for AWS
+Labs and CTFs,Cloud security,CloudGoat,,,https://github.com/RhinoSecurityLabs/cloudgoat,Intermediate,Free,Vulnerable AWS environments
+Labs and CTFs,Cloud security,Kubernetes Goat,,,https://github.com/madhuakula/kubernetes-goat,Intermediate,Free,Vulnerable Kubernetes lab
+Labs and CTFs,Digital forensics and malware,NIST CFReDS,,,https://cfreds.nist.gov,Intermediate,Free,Sample forensic images for practice
+Labs and CTFs,Foundations,OverTheWire: Bandit,,,https://overthewire.org/wargames/bandit/,Beginner,Free,Learn the Linux command line by playing
+Labs and CTFs,Foundations,Subnetting Practice,,,https://subnettingpractice.com,Beginner,Free,Questions to practise subnetting
+Labs and CTFs,Network and Active Directory testing,GOAD,,,https://github.com/Orange-Cyberdefense/GOAD,Advanced,Free,Vulnerable Active Directory lab
+Labs and CTFs,OSINT,TraceLabs,,,https://www.tracelabs.org,Beginner,Free,OSINT for finding missing people
+Labs and CTFs,SOC and blue team,LetsDefend,,,https://letsdefend.io,Beginner,Free and paid,Practise as a SOC analyst
+Labs and CTFs,SOC and blue team,CyberDefenders,,,https://cyberdefenders.org,Intermediate,Free and paid,Blue team challenges and labs
+Labs and CTFs,SOC and blue team,Blue Team Labs Online,,,https://blueteamlabs.online,Intermediate,Free and paid,Investigations and defence challenges
+Labs and CTFs,SOC and blue team,Splunk Boss of the SOC,,,https://github.com/splunk/botsv3,Intermediate,Free,Dataset for practising investigations in Splunk
+Labs and CTFs,SOC and blue team,KC7 Cyber,,,https://kc7cyber.com,Beginner,Free,Investigation game using KQL
+Labs and CTFs,SOC and blue team,Malware Traffic Analysis,,,https://www.malware-traffic-analysis.net,Intermediate,Free,Packet captures and exercises
+Labs and CTFs,Web security,OWASP Juice Shop,,,https://owasp.org/projects/juice-shop,Beginner,Free,Deliberately insecure shop to practise on
+Labs and CTFs,Web security,OWASP WebGoat,,,https://owasp.org/projects/webgoat,Beginner,Free,Insecure app with lessons built in
+Labs and CTFs,Web security,DVWA,,,https://github.com/digininja/DVWA,Beginner,Free,Damn Vulnerable Web Application
+Labs and CTFs,Web security,crAPI,,,https://github.com/OWASP/crAPI,Intermediate,Free,Vulnerable API for practice
+Labs and CTFs,Web security,XSS Game,,,https://xss-game.appspot.com,Beginner,Free,Google's cross site scripting game
+Tools,General,Kali Linux,,,https://www.kali.org,Beginner,Free,Security testing distribution
+Tools,General,Parrot Security,,,https://parrotsec.org,Beginner,Free,Lightweight security distribution
+Tools,General,Burp Suite Community,,,https://portswigger.net/burp/communitydownload,Beginner,Free,Web testing proxy
+Tools,General,ZAP,,,https://www.zaproxy.org,Beginner,Free,Open source web scanner
+Tools,General,Wireshark,,,https://www.wireshark.org,Beginner,Free,Packet analyser
+Tools,General,Nmap,,,https://nmap.org,Beginner,Free,Network scanner
+Tools,General,Nessus Essentials,,,https://www.tenable.com/products/nessus/nessus-essentials,Beginner,Free,Vulnerability scanner for home labs
+Tools,General,Greenbone OpenVAS,,,https://greenbone.github.io/docs/latest/,Intermediate,Free,Open source vulnerability scanner
+Tools,General,Hashcat,,,https://hashcat.net/hashcat/,Intermediate,Free,Password recovery tool
+Tools,General,John the Ripper,,,https://www.openwall.com/john/,Intermediate,Free,Password auditing tool
+Tools,General,CyberChef,,,https://gchq.github.io/CyberChef/,Beginner,Free,"Decode, decrypt and convert data"
+Tools,General,Nuclei,,,https://github.com/projectdiscovery/nuclei,Intermediate,Free,Template based scanner
+Tools,General,Snort,,,https://www.snort.org,Intermediate,Free and paid,Intrusion detection system
+Tools,General,Suricata,,,https://suricata.io,Intermediate,Free,Network threat detection engine
+Tools,General,Zeek,,,https://zeek.org,Intermediate,Free,Network traffic monitoring
+Tools,General,VirtualBox,,,https://www.virtualbox.org,Beginner,Free,Run virtual machines for your lab
+Tools,General,Bitwarden,,,https://bitwarden.com,Beginner,Free and paid,Password manager
+Tools,AI security,garak,,,https://github.com/NVIDIA/garak,Advanced,Free,Scanner for LLM weaknesses
+Tools,AI security,PyRIT,,,https://github.com/microsoft/PyRIT,Advanced,Free,Microsoft's AI red teaming tool
+Tools,Cloud security,Prowler,,,https://github.com/prowler-cloud/prowler,Intermediate,Free,Checks cloud accounts against best practice
+Tools,Cloud security,ScoutSuite,,,https://github.com/nccgroup/ScoutSuite,Intermediate,Free,Multi cloud security audit
+Tools,Digital forensics and malware,Autopsy,,,https://www.autopsy.com,Beginner,Free,Free digital forensics platform
+Tools,Digital forensics and malware,Volatility 3,,,https://github.com/volatilityfoundation/volatility3,Intermediate,Free,Memory forensics framework
+Tools,Digital forensics and malware,Eric Zimmerman's tools,,,https://ericzimmerman.github.io,Intermediate,Free,Windows forensic tools
+Tools,Digital forensics and malware,Ghidra,,,https://github.com/NationalSecurityAgency/ghidra,Advanced,Free,Reverse engineering tool released by the NSA
+Tools,Digital forensics and malware,FLARE VM,,,https://github.com/mandiant/flare-vm,Advanced,Free,Windows setup for malware analysis
+Tools,Digital forensics and malware,REMnux,,,https://remnux.org,Intermediate,Free,Linux toolkit for malware analysis
+Tools,Digital forensics and malware,ANY.RUN,,,https://any.run,Intermediate,Free and paid,Interactive malware sandbox
+Tools,Digital forensics and malware,Hybrid Analysis,,,https://www.hybrid-analysis.com,Beginner,Free,Free malware analysis service
+Tools,Digital forensics and malware,VirusTotal,,,https://www.virustotal.com,Beginner,Free and paid,"Checks files, links and hashes"
+Tools,Foundations,explainshell,,,https://explainshell.com,Beginner,Free,Breaks down what any command does
+Tools,Identity and access management,Keycloak,,,https://www.keycloak.org,Intermediate,Free,Open source identity provider for your lab
+Tools,"Mobile, IoT and industrial",MobSF,,,https://github.com/MobSF/Mobile-Security-Framework-MobSF,Intermediate,Free,Automated mobile app analysis
+Tools,"Mobile, IoT and industrial",Frida,,,https://frida.re,Advanced,Free,Inspect apps while they run
+Tools,Network and Active Directory testing,revshells,,,https://www.revshells.com,Intermediate,Free,Reverse shell generator for labs
+Tools,OSINT,Shodan,,,https://www.shodan.io,Intermediate,Free and paid,Search engine for connected devices
+Tools,OSINT,Censys,,,https://search.censys.io,Intermediate,Free and paid,Search hosts and certificates
+Tools,OSINT,crt.sh,,,https://crt.sh,Beginner,Free,Search certificate records for subdomains
+Tools,OSINT,Have I Been Pwned,,,https://haveibeenpwned.com,Beginner,Free,Check whether an email was in a breach
+Tools,OSINT,Wayback Machine,,,https://web.archive.org,Beginner,Free,Old copies of websites
+Tools,OSINT,theHarvester,,,https://github.com/laramies/theHarvester,Beginner,Free,Collects emails and subdomains
+Tools,OSINT,SpiderFoot,,,https://github.com/smicallef/spiderfoot,Intermediate,Free,Automated OSINT collection
+Tools,OSINT,Sherlock,,,https://github.com/sherlock-project/sherlock,Beginner,Free,Finds a username across sites
+Tools,Secure coding and DevSecOps,Semgrep,,,https://semgrep.dev,Intermediate,Free and paid,Code scanner with custom rules
+Tools,Secure coding and DevSecOps,CodeQL,,,https://codeql.github.com,Advanced,Free,GitHub's code analysis engine
+Tools,Secure coding and DevSecOps,Trivy,,,https://github.com/aquasecurity/trivy,Intermediate,Free,Scans containers and code for flaws
+Tools,Secure coding and DevSecOps,Gitleaks,,,https://github.com/gitleaks/gitleaks,Beginner,Free,Finds secrets left in code
+Tools,Secure coding and DevSecOps,OWASP Dependency-Check,,,https://owasp.org/projects/dependency-check,Intermediate,Free,Finds vulnerable libraries
+Tools,Secure coding and DevSecOps,OWASP Threat Dragon,,,https://owasp.org/projects/threat-dragon,Intermediate,Free,Free threat modelling tool
+Tools,SOC and blue team,Atomic Red Team,,,https://github.com/redcanaryco/atomic-red-team,Intermediate,Free,Small tests to check your detections
+Tools,SOC and blue team,Sigma rules,,,https://github.com/SigmaHQ/sigma,Intermediate,Free,Shared detection rules for any SIEM
+Tools,SOC and blue team,Security Onion,,,https://securityonionsolutions.com,Intermediate,Free and paid,Free platform for monitoring and threat hunting
+Tools,SOC and blue team,Sysmon,,,https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon,Intermediate,Free,Detailed Windows activity logging
+Tools,Threat intelligence,AlienVault OTX,,,https://otx.alienvault.com,Beginner,Free,Community threat intelligence
+Tools,Threat intelligence,MISP,,,https://www.misp-project.org,Intermediate,Free,Open source threat sharing platform
+Tools,Threat intelligence,OpenCTI,,,https://github.com/OpenCTI-Platform/opencti,Advanced,Free,Platform for managing threat intelligence
+Tools,Threat intelligence,AbuseIPDB,,,https://www.abuseipdb.com,Beginner,Free and paid,Check and report bad IP addresses
+Tools,Threat intelligence,GreyNoise,,,https://www.greynoise.io,Intermediate,Free and paid,Separates internet background noise from real threats
+Tools,Threat intelligence,urlscan.io,,,https://urlscan.io,Beginner,Free and paid,Safely inspect a website
+Tools,Web security,jwt.io,,,https://jwt.io,Beginner,Free,Decode and understand JSON Web Tokens
+Tools,Web security,SecurityHeaders,,,https://securityheaders.com,Beginner,Free,Checks a site's security headers
+Tools,Web security,SSL Labs Server Test,,,https://www.ssllabs.com/ssltest/,Beginner,Free,Checks a site's TLS setup
+Tools,Web security,SecLists,,,https://github.com/danielmiessler/SecLists,Intermediate,Free,Wordlists used in security testing
+Guides and documentation,General,The Book of Secret Knowledge,,,https://github.com/trimstray/the-book-of-secret-knowledge,All levels,Free,Huge list of tools and guides
+Guides and documentation,General,Awesome Security,,,https://github.com/sbilly/awesome-security,All levels,Free,Curated security list
+Guides and documentation,General,Awesome Hacking,,,https://github.com/Hack-with-Github/Awesome-Hacking,All levels,Free,Collection of topic lists
+Guides and documentation,General,Let's Encrypt documentation,,,https://letsencrypt.org/docs/,Beginner,Free,How free TLS certificates work
+Guides and documentation,Bug bounty,Nahamsec's beginner resources,,,https://github.com/nahamsec/Resources-for-Beginner-Bug-Bounty-Hunters,Beginner,Free,Where to start in bug bounty
+Guides and documentation,Bug bounty,Pentester Land writeups,,,https://pentester.land/writeups/,Intermediate,Free,Large list of bug bounty writeups
+Guides and documentation,Cloud security,AWS Security Documentation,,,https://docs.aws.amazon.com/security/,Intermediate,Free,Security guides for AWS services
+Guides and documentation,Cloud security,Azure security documentation,,,https://learn.microsoft.com/en-us/azure/security/,Intermediate,Free,Official Azure security guides
+Guides and documentation,Cloud security,Google Cloud security best practices,,,https://cloud.google.com/security/best-practices,Intermediate,Free,Official Google Cloud guides
+Guides and documentation,Cloud security,Hacking The Cloud,,,https://hackingthe.cloud,Advanced,Free,Encyclopedia of cloud attack techniques
+Guides and documentation,Cloud security,Kubernetes security documentation,,,https://kubernetes.io/docs/concepts/security/,Intermediate,Free,Official Kubernetes security concepts
+Guides and documentation,Digital forensics and malware,SANS DFIR posters,,,https://www.sans.org/posters/,All levels,Free,Cheat sheets for forensics and response
+Guides and documentation,Digital forensics and malware,AboutDFIR,,,https://aboutdfir.com,All levels,Free,Directory of DFIR learning and jobs
+Guides and documentation,Digital forensics and malware,DFIR Diva,,,https://dfirdiva.com,Beginner,Free,Free and affordable DFIR training lists
+Guides and documentation,Digital forensics and malware,YARA documentation,,,https://yara.readthedocs.io,Intermediate,Free,Write rules to identify malware
+Guides and documentation,Foundations,GTFOBins,,,https://gtfobins.org/,Intermediate,Free,Unix programs that can be misused for privilege escalation
+Guides and documentation,Foundations,Wireshark documentation,,,https://www.wireshark.org/docs/,Intermediate,Free,Official guides for packet analysis
+Guides and documentation,Foundations,Python official tutorial,,,https://docs.python.org/3/tutorial/,Beginner,Free,Learn Python from its own documentation
+Guides and documentation,Foundations,PowerShell documentation,,,https://learn.microsoft.com/en-us/powershell/,Beginner,Free,Official PowerShell guides
+Guides and documentation,Foundations,MDN Web Docs,,,https://developer.mozilla.org,Beginner,Free,"Reference for HTML, JavaScript and HTTP"
+Guides and documentation,"Governance, risk and privacy",SANS policy templates,,,https://www.sans.org/information-security-policy/,Beginner,Free,Ready made security policies
+Guides and documentation,"Governance, risk and privacy",UK ICO guidance,,,https://ico.org.uk/for-organisations/,Beginner,Free,Practical data protection guidance
+Guides and documentation,Identity and access management,Microsoft Entra documentation,,,https://learn.microsoft.com/en-us/entra/,All levels,Free,Official guides for Entra ID
+Guides and documentation,Identity and access management,Okta Developer,,,https://developer.okta.com,Intermediate,Free,Guides and free developer account
+Guides and documentation,Identity and access management,Auth0 documentation,,,https://auth0.com/docs,Intermediate,Free,Authentication and authorisation explained
+Guides and documentation,Identity and access management,OpenID Connect,,,https://openid.net/developers/how-connect-works/,Intermediate,Free,How OpenID Connect works
+Guides and documentation,Identity and access management,FIDO Alliance: passkeys,,,https://fidoalliance.org/passkeys/,Beginner,Free,How passkeys work
+Guides and documentation,Identity and access management,AWS IAM documentation,,,https://docs.aws.amazon.com/iam/,Intermediate,Free,"Users, roles and policies in AWS"
+Guides and documentation,Identity and access management,IDPro Body of Knowledge,,,https://bok.idpro.org,Intermediate,Free,Free reference written by identity professionals
+Guides and documentation,Identity and access management,SailPoint Developer Community,,,https://developer.sailpoint.com,Advanced,Free,Identity governance guides
+Guides and documentation,Identity and access management,CyberArk documentation,,,https://docs.cyberark.com,Advanced,Free,Privileged access management guides
+Guides and documentation,"Mobile, IoT and industrial",Android security documentation,,,https://source.android.com/docs/security,Intermediate,Free,How Android protects devices
+Guides and documentation,Network and Active Directory testing,Nmap Reference Guide,,,https://nmap.org/book/man.html,Beginner,Free,Official Nmap manual
+Guides and documentation,Network and Active Directory testing,Active Directory Security,,,https://adsecurity.org,Advanced,Free,Research on attacking and defending AD
+Guides and documentation,Network and Active Directory testing,BloodHound documentation,,,https://bloodhound.specterops.io,Intermediate,Free,Map attack paths in Active Directory
+Guides and documentation,Network and Active Directory testing,LOLBAS,,,https://lolbas-project.github.io,Intermediate,Free,Windows programs that attackers misuse
+Guides and documentation,Network and Active Directory testing,Red Team Notes,,,https://www.ired.team,Advanced,Free,Notes on red team techniques
+Guides and documentation,Network and Active Directory testing,WADComs,,,https://wadcoms.github.io,Intermediate,Free,Interactive command sheet for Windows and AD
+Guides and documentation,OSINT,OSINT Framework,,,https://osintframework.com,Beginner,Free,Tree of OSINT tools by topic
+Guides and documentation,OSINT,Bellingcat guides,,,https://www.bellingcat.com/category/resources/,Beginner,Free,Investigation guides from working researchers
+Guides and documentation,OSINT,IntelTechniques,,,https://inteltechniques.com,Intermediate,Free and paid,OSINT and privacy resources by Michael Bazzell
+Guides and documentation,Secure coding and DevSecOps,OWASP Cheat Sheet Series,,,https://cheatsheetseries.owasp.org,Intermediate,Free,Short guides for building securely
+Guides and documentation,SOC and blue team,Wazuh documentation,,,https://documentation.wazuh.com,Intermediate,Free,Open source SIEM and XDR
+Guides and documentation,SOC and blue team,Elastic Security documentation,,,https://www.elastic.co/docs/solutions/security,Intermediate,Free,SIEM and endpoint security guides
+Guides and documentation,SOC and blue team,Ultimate Windows Security event log,,,https://www.ultimatewindowssecurity.com/securitylog/encyclopedia/,Beginner,Free,Meaning of Windows event IDs
+Guides and documentation,Web security,PayloadsAllTheThings,,,https://github.com/swisskyrepo/PayloadsAllTheThings,Intermediate,Free,Payloads and bypasses for authorised testing
+Guides and documentation,Web security,HackTricks,,,https://hacktricks.wiki/en/index.html,Intermediate,Free,Huge pentesting notebook
+Standards and frameworks,AI security,OWASP GenAI Security Project,,,https://genai.owasp.org,Intermediate,Free,Top 10 risks for LLM applications and agents
+Standards and frameworks,AI security,MITRE ATLAS,,,https://atlas.mitre.org,Intermediate,Free,Attack techniques against AI systems
+Standards and frameworks,AI security,NIST AI Risk Management Framework,,,https://www.nist.gov/itl/ai-risk-management-framework,Intermediate,Free,Managing AI risk
+Standards and frameworks,Bug bounty,Bugcrowd Vulnerability Rating Taxonomy,,,https://bugcrowd.com/vulnerability-rating-taxonomy,Intermediate,Free,How findings are rated
+Standards and frameworks,Cloud security,Cloud Security Alliance,,,https://cloudsecurityalliance.org,Intermediate,Free and paid,"Research, guidance and the CCSK"
+Standards and frameworks,"Governance, risk and privacy",NIST Cybersecurity Framework,,,https://www.nist.gov/cyberframework,All levels,Free,The most widely used security framework
+Standards and frameworks,"Governance, risk and privacy",NIST SP 800-53,,,https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final,Advanced,Free,Catalogue of security and privacy controls
+Standards and frameworks,"Governance, risk and privacy",NIST Risk Management Framework,,,https://csrc.nist.gov/projects/risk-management/about-rmf,Intermediate,Free,Steps for managing security risk
+Standards and frameworks,"Governance, risk and privacy",CIS Controls,,,https://www.cisecurity.org/controls,Beginner,Free,Prioritised list of protections
+Standards and frameworks,"Governance, risk and privacy",CIS Benchmarks,,,https://www.cisecurity.org/cis-benchmarks,Intermediate,Free,Secure settings for systems
+Standards and frameworks,"Governance, risk and privacy",ISO/IEC 27001,,,https://www.iso.org/standard/27001,Intermediate,Paid,The information security management standard
+Standards and frameworks,"Governance, risk and privacy",PCI Security Standards Council,,,https://www.pcisecuritystandards.org,Intermediate,Free,Rules for protecting card data
+Standards and frameworks,"Governance, risk and privacy",GDPR text,,,https://gdpr-info.eu,Intermediate,Free,"The full GDPR, easy to browse"
+Standards and frameworks,Identity and access management,NIST Digital Identity Guidelines,,,https://pages.nist.gov/800-63-4/,Advanced,Free,The standard for identity proofing and login
+Standards and frameworks,"Mobile, IoT and industrial",OWASP Mobile Application Security,,,https://mas.owasp.org,Intermediate,Free,Testing guide and standard for mobile apps
+Standards and frameworks,"Mobile, IoT and industrial",OWASP Internet of Things,,,https://owasp.org/projects/internet-of-things,Intermediate,Free,IoT risks and testing
+Standards and frameworks,"Mobile, IoT and industrial",ATT&CK for ICS,,,https://attack.mitre.org/matrices/ics/,Advanced,Free,Attacker techniques in industrial systems
+Standards and frameworks,Network and Active Directory testing,NIST SP 800-115,,,https://csrc.nist.gov/pubs/sp/800/115/final,Intermediate,Free,Guide to security testing and assessment
+Standards and frameworks,Secure coding and DevSecOps,OWASP ASVS,,,https://asvs.owasp.org,Intermediate,Free,Checklist for verifying app security
+Standards and frameworks,Secure coding and DevSecOps,OWASP SAMM,,,https://owaspsamm.org,Advanced,Free,Measure a software security programme
+Standards and frameworks,Secure coding and DevSecOps,CWE Top 25,,,https://cwe.mitre.org/top25/,Intermediate,Free,Most dangerous software weaknesses
+Standards and frameworks,Secure coding and DevSecOps,SLSA,,,https://slsa.dev,Advanced,Free,Framework for safer software supply chains
+Standards and frameworks,SOC and blue team,MITRE ATT&CK,,,https://attack.mitre.org,All levels,Free,Knowledge base of attacker tactics and techniques
+Standards and frameworks,SOC and blue team,MITRE D3FEND,,,https://d3fend.mitre.org,Intermediate,Free,Knowledge base of defensive techniques
+Standards and frameworks,Threat intelligence,FIRST EPSS,,,https://www.first.org/epss/,Intermediate,Free,Likelihood that a flaw will be exploited
+Standards and frameworks,Web security,OWASP Top 10,,,https://owasp.org/projects/top-ten,Beginner,Free,The most critical web application risks
+Standards and frameworks,Web security,OWASP Web Security Testing Guide,,,https://owasp.org/projects/web-security-testing-guide,Intermediate,Free,Full method for testing web apps
+Standards and frameworks,Web security,OWASP API Security Top 10,,,https://owasp.org/projects/api-security-project,Intermediate,Free,The main API risks
+Threat data and news,General,Krebs on Security,,,https://krebsonsecurity.com,All levels,Free,Investigative cybercrime reporting
+Threat data and news,General,BleepingComputer,,,https://www.bleepingcomputer.com,All levels,Free,Daily security news
+Threat data and news,General,The Hacker News,,,https://thehackernews.com,All levels,Free,Daily security news
+Threat data and news,General,Dark Reading,,,https://www.darkreading.com,All levels,Free,News for security professionals
+Threat data and news,General,SecurityWeek,,,https://www.securityweek.com,All levels,Free,Industry news and analysis
+Threat data and news,General,The Record,,,https://therecord.media,All levels,Free,Cybercrime and policy news
+Threat data and news,General,Schneier on Security,,,https://www.schneier.com,All levels,Free,Essays by Bruce Schneier
+Threat data and news,General,Google Project Zero,,,https://projectzero.google,Advanced,Free,Advanced vulnerability research
+Threat data and news,General,Troy Hunt,,,https://www.troyhunt.com,All levels,Free,Breaches and web security
+Threat data and news,General,tl;dr sec,,,https://tldrsec.com,Intermediate,Free,Weekly newsletter
+Threat data and news,General,Verizon Data Breach Investigations Report,,,https://www.verizon.com/business/resources/reports/dbir/,All levels,Free,Yearly breach statistics
+Threat data and news,General,Darknet Diaries,,,https://darknetdiaries.com,All levels,Free,Podcast of true hacking stories
+Threat data and news,General,Risky Business,,,https://risky.biz,Intermediate,Free,Weekly security news podcast
+Threat data and news,Digital forensics and malware,MalwareBazaar,,,https://bazaar.abuse.ch,Advanced,Free,Malware samples for researchers
+Threat data and news,"Mobile, IoT and industrial",CISA industrial control systems,,,https://www.cisa.gov/topics/industrial-control-systems,Intermediate,Free,Guidance and training for critical systems
+Threat data and news,Network and Active Directory testing,Exploit Database,,,https://www.exploit-db.com,Intermediate,Free,Archive of public exploits
+Threat data and news,OSINT,Google Hacking Database,,,https://www.exploit-db.com/google-hacking-database,Intermediate,Free,Search queries that reveal exposed data
+Threat data and news,SOC and blue team,SANS Internet Storm Center,,,https://isc.sans.edu,All levels,Free,Daily reports on what is being attacked
+Threat data and news,SOC and blue team,The DFIR Report,,,https://thedfirreport.com,Intermediate,Free,Detailed reports of real intrusions
+Threat data and news,Threat intelligence,abuse.ch,,,https://abuse.ch,Intermediate,Free,Feeds on malware and botnets
+Threat data and news,Threat intelligence,ThreatFox,,,https://threatfox.abuse.ch,Intermediate,Free,Shared indicators of compromise
+Threat data and news,Threat intelligence,Cisco Talos,,,https://talosintelligence.com,Beginner,Free,Reputation lookups and research
+Threat data and news,Threat intelligence,PhishTank,,,https://phishtank.org,Beginner,Free,Database of phishing links
+Threat data and news,Threat intelligence,CISA Known Exploited Vulnerabilities,,,https://www.cisa.gov/known-exploited-vulnerabilities-catalog,All levels,Free,Flaws attackers are using now
+Threat data and news,Threat intelligence,National Vulnerability Database,,,https://nvd.nist.gov,All levels,Free,Details and scores for CVEs
+Threat data and news,Threat intelligence,CVE Program,,,https://www.cve.org,All levels,Free,Official list of CVE records
+Threat data and news,Threat intelligence,Malpedia,,,https://malpedia.caad.fkie.fraunhofer.de,Advanced,Free,Reference on malware families
+Certifications and careers,General,CompTIA Security+,,,https://www.comptia.org/en-us/certifications/security/,Beginner,Paid,Popular first security certification
+Certifications and careers,General,OSCP by OffSec,,,https://www.offsec.com/courses/pen-200/,Advanced,Paid,Hands on penetration testing certification
+Certifications and careers,General,CISSP by ISC2,,,https://www.isc2.org/certifications/cissp,Advanced,Paid,Senior security certification
+Certifications and careers,General,GIAC certifications,,,https://www.giac.org,Advanced,Paid,Specialist certifications linked to SANS
+Certifications and careers,General,INE Security,,,https://ine.com/security,Beginner,Paid,Training and eJPT certification
+Certifications and careers,General,Security Certification Roadmap,,,https://pauljerimy.com/security-certification-roadmap/,All levels,Free,Chart comparing hundreds of certifications
+Certifications and careers,General,CyberSeek,,,https://www.cyberseek.org,Beginner,Free,Career paths and job data for the US
+Certifications and careers,General,NICE Framework,,,https://niccs.cisa.gov/tools/nice-framework,All levels,Free,Security roles and the skills each needs
+Certifications and careers,General,SFIA,,,https://sfia-online.org,Intermediate,Free,Skills levels for digital roles
+Certifications and careers,"Governance, risk and privacy",ISACA,,,https://www.isaca.org,Intermediate,Paid,"CISA, CISM and CRISC certifications"
+Certifications and careers,Identity and access management,SC-300 Identity and Access Administrator,,,https://learn.microsoft.com/en-us/credentials/certifications/identity-and-access-administrator/,Intermediate,Free and paid,Microsoft's IAM certification and free study path
+Bug bounty and Africa,Bug bounty,HackerOne,,,https://www.hackerone.com,Intermediate,Free,Bug bounty platform
+Bug bounty and Africa,Bug bounty,Bugcrowd,,,https://www.bugcrowd.com,Intermediate,Free,Bug bounty platform
+Bug bounty and Africa,Bug bounty,Intigriti,,,https://www.intigriti.com,Intermediate,Free,European bug bounty platform
+Bug bounty and Africa,Bug bounty,YesWeHack,,,https://www.yeswehack.com,Intermediate,Free,Bug bounty platform
+Bug bounty and Africa,Bug bounty,HackerOne Hacktivity,,,https://hackerone.com/hacktivity/overview,Intermediate,Free,Publicly disclosed reports to learn from
+Bug bounty and Africa,Bug bounty,Google Bug Hunters,,,https://bughunters.google.com,Intermediate,Free,Google's reward programmes and lessons
+Bug bounty and Africa,Nigeria and Africa,Nigeria Data Protection Commission,,,https://ndpc.gov.ng,All levels,Free,The Nigerian data protection regulator
+Bug bounty and Africa,Nigeria and Africa,ngCERT,,,https://cert.gov.ng,All levels,Free,Nigeria's computer emergency response team
+Bug bounty and Africa,Nigeria and Africa,NITDA,,,https://nitda.gov.ng,All levels,Free,Nigeria's IT development agency and advisories
+Bug bounty and Africa,Nigeria and Africa,Central Bank of Nigeria,,,https://www.cbn.gov.ng,Intermediate,Free,Cybersecurity rules for banks and payment firms
+Bug bounty and Africa,Nigeria and Africa,Nigerian Communications Commission,,,https://www.ncc.gov.ng,All levels,Free,Telecoms regulator and consumer advisories
+Bug bounty and Africa,Nigeria and Africa,AfricaCERT,,,https://www.africacert.org,All levels,Free,Links response teams across Africa
+Bug bounty and Africa,Nigeria and Africa,Serianu,,,https://www.serianu.com,Intermediate,Free,Africa focused cybersecurity reports
